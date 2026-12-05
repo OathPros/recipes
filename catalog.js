@@ -1,0 +1,464 @@
+/* Recipe catalogue. One entry per recipe. */
+window.RECIPES = [
+  {
+    "id": "chicken-meatballs-rice",
+    "title": "Chicken meatballs with peas & basmati",
+    "description": "Sweet potato meatballs, lemony broth and crisp cabbage slaw.",
+    "prep": 15,
+    "cook": 30,
+    "marinate": 0,
+    "difficulty": 4,
+    "serves": 4,
+    "protein": "Chicken",
+    "cuisine": "Mediterranean-inspired",
+    "method": "Stovetop + oven",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "tags": [
+      "Comfort food",
+      "Family dinner",
+      "Rice",
+      "Meal prep"
+    ],
+    "video": null,
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "sweetpotato",
+            "Sweet potato",
+            1,
+            ""
+          ],
+          [
+            "onion",
+            "Onions",
+            2,
+            ""
+          ],
+          [
+            "herbs",
+            "Parsley, dill & cilantro",
+            1,
+            "bunch"
+          ],
+          [
+            "cabbage",
+            "Cabbage",
+            0.5,
+            "head"
+          ],
+          [
+            "carrots",
+            "Carrots",
+            2,
+            ""
+          ],
+          [
+            "garlic",
+            "Garlic",
+            1,
+            "clove"
+          ],
+          [
+            "celery",
+            "Celery",
+            3,
+            "stalk"
+          ],
+          [
+            "lemon",
+            "Lemon",
+            1,
+            ""
+          ]
+        ]
+      ],
+      [
+        "Meat & frozen",
+        [
+          [
+            "chicken",
+            "Ground chicken",
+            1.5,
+            "lb"
+          ],
+          [
+            "peas",
+            "Frozen sweet peas",
+            10,
+            "oz"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "rice",
+            "Basmati rice",
+            2,
+            "cup"
+          ],
+          [
+            "broth",
+            "Chicken broth",
+            6,
+            "cup"
+          ],
+          [
+            "oil",
+            "Olive oil",
+            3,
+            "tbsp"
+          ],
+          [
+            "turmeric",
+            "Ground turmeric",
+            1,
+            "tsp"
+          ],
+          [
+            "vinegar",
+            "White vinegar",
+            0.25,
+            "cup"
+          ],
+          [
+            "sugar",
+            "Sugar",
+            1,
+            "tbsp"
+          ],
+          [
+            "salt",
+            "Salt",
+            1,
+            "tsp"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            0.5,
+            "tsp"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/chicken-meatballs-rice.html",
+    "image": "images/chicken-meatballs-rice.svg",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "sheet-pan-crunchwrap-supreme",
+    "title": "Sheet pan crunchwrap supreme",
+    "description": "Crispy tortillas, seasoned beef, cheddar and creamy taco sauce.",
+    "prep": 20,
+    "cook": 35,
+    "marinate": 0,
+    "difficulty": 4,
+    "serves": 6,
+    "protein": "Beef",
+    "cuisine": "Tex-Mex",
+    "method": "Sheet pan",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Family dinner",
+      "Comfort food",
+      "Budget-friendly"
+    ],
+    "video": "https://youtube.com/shorts/5BiNhkulDKA?si=fuJvuJMbI-f0lB4i",
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "lettuce",
+            "Shredded lettuce",
+            2,
+            "cup"
+          ],
+          [
+            "tomatoes",
+            "Tomatoes",
+            2,
+            ""
+          ],
+          [
+            "lime",
+            "Lime",
+            1,
+            ""
+          ]
+        ]
+      ],
+      [
+        "Meat",
+        [
+          [
+            "beef",
+            "Ground beef",
+            2,
+            "lb"
+          ]
+        ]
+      ],
+      [
+        "Dairy & refrigerated",
+        [
+          [
+            "cheddar",
+            "Shredded cheddar",
+            1.5,
+            "cup"
+          ],
+          [
+            "cream",
+            "Sour cream",
+            1,
+            "cup"
+          ],
+          [
+            "yogurt",
+            "Greek yogurt (or extra sour cream)",
+            0.3333333333333333,
+            "cup"
+          ],
+          [
+            "milk",
+            "Milk (or use water)",
+            0.3333333333333333,
+            "cup"
+          ],
+          [
+            "butter",
+            "Butter",
+            3,
+            "tbsp"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "tortillas",
+            "Burrito-size flour tortillas",
+            8,
+            "whole"
+          ],
+          [
+            "tostadas",
+            "Tostadas",
+            6,
+            "whole"
+          ],
+          [
+            "broth",
+            "Beef broth",
+            1,
+            "cup"
+          ],
+          [
+            "taco",
+            "Taco seasoning",
+            7,
+            "tbsp"
+          ],
+          [
+            "mayo",
+            "Mayonnaise",
+            0.3333333333333333,
+            "cup"
+          ],
+          [
+            "parsley",
+            "Dried parsley",
+            1,
+            "tbsp"
+          ],
+          [
+            "paprika",
+            "Paprika",
+            0.5,
+            "tsp"
+          ],
+          [
+            "garlic",
+            "Garlic powder",
+            0.5,
+            "tsp"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/sheet-pan-crunchwrap-supreme.html",
+    "image": "images/sheet-pan-crunchwrap-supreme.svg",
+    "added": "2026-12-05",
+    "thumbnail": "https://i.ytimg.com/vi/5BiNhkulDKA/hqdefault.jpg"
+  },
+  {
+    "id": "sheet-pan-skirt-steak-fajitas",
+    "title": "Sheet pan skirt steak fajitas",
+    "description": "Citrus-marinated skirt steak, roasted peppers and fresh guacamole.",
+    "prep": 20,
+    "cook": 30,
+    "marinate": 120,
+    "marinateMax": 360,
+    "difficulty": 3,
+    "serves": 4,
+    "protein": "Beef",
+    "cuisine": "Tex-Mex",
+    "method": "Sheet pan",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "tags": [
+      "Family dinner",
+      "Make ahead",
+      "Fresh",
+      "Guacamole"
+    ],
+    "video": "https://youtube.com/shorts/VK_FtsT5LVI?si=bbkeC1jPXuS6nUj1",
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "jalapeno",
+            "Jalapeño",
+            1,
+            ""
+          ],
+          [
+            "cilantro",
+            "Fresh cilantro",
+            1,
+            "bunch"
+          ],
+          [
+            "garlic",
+            "Garlic cloves",
+            4,
+            ""
+          ],
+          [
+            "lime",
+            "Limes",
+            3,
+            ""
+          ],
+          [
+            "lemon",
+            "Lemon",
+            1,
+            ""
+          ],
+          [
+            "orange",
+            "Orange",
+            1,
+            ""
+          ],
+          [
+            "onion",
+            "White onions",
+            1.5,
+            ""
+          ],
+          [
+            "peppers",
+            "Bell peppers, mixed colours",
+            3,
+            ""
+          ],
+          [
+            "avocados",
+            "Ripe avocados",
+            3,
+            ""
+          ],
+          [
+            "serrano",
+            "Serrano chili",
+            1,
+            ""
+          ]
+        ]
+      ],
+      [
+        "Meat",
+        [
+          [
+            "steak",
+            "Skirt steak",
+            2,
+            "lb"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "oil",
+            "Olive oil",
+            4,
+            "tbsp"
+          ],
+          [
+            "paprika",
+            "Paprika",
+            2,
+            "tsp"
+          ],
+          [
+            "cumin",
+            "Cumin",
+            2,
+            "tsp"
+          ],
+          [
+            "onionpowder",
+            "Onion powder",
+            2,
+            "tsp"
+          ],
+          [
+            "salt",
+            "Salt",
+            0,
+            "taste"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            0,
+            "taste"
+          ],
+          [
+            "tortillas",
+            "Flour or corn tortillas",
+            8,
+            "whole"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/sheet-pan-skirt-steak-fajitas.html",
+    "image": "images/sheet-pan-skirt-steak-fajitas.svg",
+    "added": "2026-12-05",
+    "thumbnail": "https://i.ytimg.com/vi/VK_FtsT5LVI/hqdefault.jpg"
+  }
+];
