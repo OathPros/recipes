@@ -22,8 +22,8 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir -p _site
-          cp index.html planner.html catalog.js .nojekyll _site/
-          cp -r images recipes _site/
+          cp index.html planner.html catalog.js favicon.svg .nojekyll _site/
+          cp -r images recipes planner _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

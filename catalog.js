@@ -149,7 +149,7 @@ window.RECIPES = [
         ]
       ]
     ],
-    "path": "recipes/chicken-meatballs-rice.html",
+    "path": "recipes/chicken-meatballs-rice/",
     "image": "images/chicken-meatballs-rice.svg",
     "added": "2026-12-05"
   },
@@ -301,7 +301,7 @@ window.RECIPES = [
         ]
       ]
     ],
-    "path": "recipes/sheet-pan-crunchwrap-supreme.html",
+    "path": "recipes/sheet-pan-crunchwrap-supreme/",
     "image": "images/sheet-pan-crunchwrap-supreme.svg",
     "added": "2026-12-05",
     "thumbnail": "https://i.ytimg.com/vi/5BiNhkulDKA/hqdefault.jpg"
@@ -456,7 +456,7 @@ window.RECIPES = [
         ]
       ]
     ],
-    "path": "recipes/sheet-pan-skirt-steak-fajitas.html",
+    "path": "recipes/sheet-pan-skirt-steak-fajitas/",
     "image": "images/sheet-pan-skirt-steak-fajitas.svg",
     "added": "2026-12-05",
     "thumbnail": "https://i.ytimg.com/vi/VK_FtsT5LVI/hqdefault.jpg"
