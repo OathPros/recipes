@@ -460,5 +460,164 @@ window.RECIPES = [
     "image": "images/sheet-pan-skirt-steak-fajitas.svg",
     "added": "2026-12-05",
     "thumbnail": "https://i.ytimg.com/vi/VK_FtsT5LVI/hqdefault.jpg"
+  },
+  {
+    "id": "creamy-beef-gnocchi",
+    "title": "Creamy Beef and Gnocchi Meal Prep",
+    "description": "Lean ground beef, potato gnocchi, spinach and sun-dried tomatoes in a creamy Parmesan sauce.",
+    "prep": 15,
+    "cook": 30,
+    "marinate": 0,
+    "difficulty": 3,
+    "serves": 6,
+    "protein": "Beef",
+    "cuisine": "Italian-inspired",
+    "method": "Stovetop",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "tags": [
+      "High protein",
+      "Meal prep",
+      "One pot",
+      "Comfort food",
+      "Gnocchi"
+    ],
+    "video": null,
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "onion",
+            "Yellow onion",
+            1,
+            ""
+          ],
+          [
+            "garlic",
+            "Garlic",
+            5,
+            "clove"
+          ],
+          [
+            "spinach",
+            "Spinach",
+            2,
+            "cup"
+          ]
+        ]
+      ],
+      [
+        "Meat",
+        [
+          [
+            "beef",
+            "96/4 lean ground beef",
+            2,
+            "lb"
+          ]
+        ]
+      ],
+      [
+        "Dairy & refrigerated",
+        [
+          [
+            "milk",
+            "Fairlife 2% milk",
+            2,
+            "cup"
+          ],
+          [
+            "creamcheese",
+            "Reduced-fat cream cheese",
+            4,
+            "oz"
+          ],
+          [
+            "parmesan",
+            "Freshly grated Parmesan",
+            0.25,
+            "cup"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "gnocchi",
+            "Potato gnocchi",
+            18,
+            "oz"
+          ],
+          [
+            "paste",
+            "Tomato paste",
+            3,
+            "tbsp"
+          ],
+          [
+            "tomatoes",
+            "Chopped sun-dried tomatoes",
+            0.25,
+            "cup"
+          ],
+          [
+            "broth",
+            "Beef broth",
+            4,
+            "cup"
+          ],
+          [
+            "italian",
+            "Italian seasoning",
+            2,
+            "tsp"
+          ],
+          [
+            "paprika",
+            "Smoked paprika",
+            2,
+            "tsp"
+          ],
+          [
+            "garlicpowder",
+            "Garlic powder",
+            1,
+            "tsp"
+          ],
+          [
+            "onionpowder",
+            "Onion powder",
+            1,
+            "tsp"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            1,
+            "tsp"
+          ],
+          [
+            "salt",
+            "Salt",
+            0,
+            "taste"
+          ],
+          [
+            "oil",
+            "Cooking oil spray",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/creamy-beef-gnocchi/",
+    "image": "images/creamy-beef-gnocchi.svg",
+    "added": "2026-12-06"
   }
 ];
