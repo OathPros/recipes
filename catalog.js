@@ -485,7 +485,7 @@ window.RECIPES = [
       "Comfort food",
       "Gnocchi"
     ],
-    "video": null,
+    "video": "https://youtube.com/shorts/xhNulyhwlVI?si=tQOSulNP3SpB7gbK",
     "shopping": [
       [
         "Produce",
@@ -618,6 +618,7 @@ window.RECIPES = [
     ],
     "path": "recipes/creamy-beef-gnocchi/",
     "image": "images/creamy-beef-gnocchi.svg",
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "thumbnail": "https://i.ytimg.com/vi/xhNulyhwlVI/hqdefault.jpg"
   }
 ];
