@@ -620,5 +620,154 @@ window.RECIPES = [
     "image": "images/creamy-beef-gnocchi.svg",
     "added": "2026-12-06",
     "thumbnail": "https://i.ytimg.com/vi/xhNulyhwlVI/hqdefault.jpg"
+  },
+  {
+    "id": "chicken-cordon-bleu",
+    "title": "Cordon Bleu",
+    "description": "Crispy chicken breast rolls filled with ham and Swiss cheese, served with a creamy Gruyère sauce.",
+    "prep": 140,
+    "cook": 20,
+    "marinate": 0,
+    "difficulty": 7,
+    "serves": 3,
+    "protein": "Chicken",
+    "cuisine": "European",
+    "method": "Deep fry + oven",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Comfort food",
+      "Cheese",
+      "Special occasion",
+      "Chilling required",
+      "Make ahead"
+    ],
+    "video": "https://youtube.com/shorts/fAJ_FGfdGhM?si=iu1zW25GB0kpirXt",
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "shallot",
+            "Shallot",
+            1,
+            "whole"
+          ],
+          [
+            "garlic",
+            "Garlic",
+            1,
+            "clove"
+          ]
+        ]
+      ],
+      [
+        "Meat",
+        [
+          [
+            "chicken",
+            "Boneless skinless chicken breasts",
+            3,
+            "whole"
+          ],
+          [
+            "ham",
+            "Ham",
+            6,
+            "slice"
+          ]
+        ]
+      ],
+      [
+        "Dairy & refrigerated",
+        [
+          [
+            "swiss",
+            "Swiss cheese",
+            6,
+            "slice"
+          ],
+          [
+            "eggs",
+            "Eggs",
+            3,
+            "whole"
+          ],
+          [
+            "butter",
+            "Butter",
+            2,
+            "tbsp"
+          ],
+          [
+            "milk",
+            "Milk",
+            0.75,
+            "cup"
+          ],
+          [
+            "cream",
+            "Heavy cream",
+            0.5,
+            "cup"
+          ],
+          [
+            "gruyere",
+            "Shredded Gruyère",
+            1,
+            "cup"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "flour",
+            "All-purpose flour",
+            1,
+            "cup"
+          ],
+          [
+            "crumbs",
+            "Breadcrumbs",
+            2,
+            "cup"
+          ],
+          [
+            "oil",
+            "Neutral frying oil",
+            0,
+            "taste"
+          ],
+          [
+            "dijon",
+            "Dijon mustard",
+            1,
+            "tsp"
+          ],
+          [
+            "sherry",
+            "Sherry",
+            0,
+            "taste"
+          ],
+          [
+            "salt",
+            "Maldon salt",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/chicken-cordon-bleu/",
+    "image": "images/chicken-cordon-bleu.svg",
+    "added": "2026-12-07",
+    "thumbnail": "https://i.ytimg.com/vi/fAJ_FGfdGhM/hqdefault.jpg"
   }
 ];
