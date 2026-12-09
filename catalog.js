@@ -796,7 +796,7 @@ window.RECIPES = [
       "Meal prep",
       "Special occasion"
     ],
-    "video": null,
+    "video": "https://youtube.com/shorts/j3f6ZPVC2Jk?si=SEtEHdsjswZXb6Iz",
     "shopping": [
       [
         "Produce",
@@ -941,6 +941,7 @@ window.RECIPES = [
     ],
     "path": "recipes/beef-bourguignon/",
     "image": "images/beef-bourguignon.svg",
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "thumbnail": "https://i.ytimg.com/vi/j3f6ZPVC2Jk/hqdefault.jpg"
   }
 ];
