@@ -769,5 +769,178 @@ window.RECIPES = [
     "image": "images/chicken-cordon-bleu.svg",
     "added": "2026-12-07",
     "thumbnail": "https://i.ytimg.com/vi/fAJ_FGfdGhM/hqdefault.jpg"
+  },
+  {
+    "id": "beef-bourguignon",
+    "title": "Beef Bourguignon",
+    "description": "Red wine-braised beef chuck with bacon, mushrooms, pearl onions and buttery mashed potatoes.",
+    "prep": 30,
+    "cook": 180,
+    "marinate": 480,
+    "marinateMax": 720,
+    "difficulty": 6,
+    "serves": 4,
+    "protein": "Beef",
+    "cuisine": "French",
+    "method": "Stovetop + oven",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "tags": [
+      "Comfort food",
+      "Make ahead",
+      "Dutch oven",
+      "Stew",
+      "Meal prep",
+      "Special occasion"
+    ],
+    "video": null,
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "onion",
+            "Yellow onion",
+            1,
+            ""
+          ],
+          [
+            "garlic",
+            "Garlic",
+            4,
+            "clove"
+          ],
+          [
+            "carrots",
+            "Carrots",
+            2,
+            ""
+          ],
+          [
+            "bouquet",
+            "Bouquet garni (thyme, parsley, bay leaf)",
+            1,
+            ""
+          ],
+          [
+            "mushrooms",
+            "Button mushrooms",
+            1,
+            "cup"
+          ],
+          [
+            "pearlonions",
+            "Peeled pearl onions",
+            0.5,
+            "cup"
+          ],
+          [
+            "parsley",
+            "Fresh parsley",
+            1,
+            "tbsp"
+          ]
+        ]
+      ],
+      [
+        "Meat",
+        [
+          [
+            "beefchuck",
+            "Beef chuck",
+            2,
+            "lb"
+          ],
+          [
+            "bacon",
+            "Bacon lardons",
+            0.5,
+            "cup"
+          ]
+        ]
+      ],
+      [
+        "Dairy & refrigerated",
+        [
+          [
+            "butter",
+            "Butter",
+            2,
+            "tbsp"
+          ],
+          [
+            "potatoes",
+            "Prepared mashed potatoes",
+            2,
+            "cup"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "wine",
+            "Dry red wine",
+            750,
+            "ml"
+          ],
+          [
+            "brandy",
+            "Brandy",
+            0.25,
+            "cup"
+          ],
+          [
+            "stock",
+            "Beef stock",
+            2,
+            "cup"
+          ],
+          [
+            "paste",
+            "Tomato paste",
+            1,
+            "tbsp"
+          ],
+          [
+            "flour",
+            "All-purpose flour",
+            2,
+            "tbsp"
+          ],
+          [
+            "salt",
+            "Kosher salt",
+            0,
+            "taste"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            0,
+            "taste"
+          ],
+          [
+            "bread",
+            "White bread",
+            2,
+            "slice"
+          ],
+          [
+            "oil",
+            "Neutral cooking oil",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/beef-bourguignon/",
+    "image": "images/beef-bourguignon.svg",
+    "added": "2026-12-09"
   }
 ];
