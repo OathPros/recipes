@@ -943,5 +943,132 @@ window.RECIPES = [
     "image": "images/beef-bourguignon.svg",
     "added": "2026-12-09",
     "thumbnail": "https://i.ytimg.com/vi/j3f6ZPVC2Jk/hqdefault.jpg"
+  },
+  {
+    "id": "latke-schnitzel-chicken-fingers",
+    "title": "Latke Schnitzel Chicken Fingers",
+    "description": "Juicy chicken tenderloins wrapped in a crisp shredded-potato and sesame crust, combining potato latkes with chicken schnitzel.",
+    "prep": 20,
+    "cook": 15,
+    "marinate": 0,
+    "difficulty": 5,
+    "serves": 4,
+    "protein": "Chicken",
+    "cuisine": "Jewish-inspired",
+    "method": "Stovetop",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Crispy",
+      "Comfort food",
+      "Hanukkah",
+      "Family dinner",
+      "Shallow fry",
+      "Potatoes",
+      "Schnitzel"
+    ],
+    "video": "https://youtube.com/shorts/-a-U8v2IFyY?si=xPzGm7wJYfSwFY4M",
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "potatoes",
+            "Russet potatoes",
+            2,
+            ""
+          ],
+          [
+            "garlic",
+            "Garlic",
+            1,
+            "clove"
+          ]
+        ]
+      ],
+      [
+        "Meat",
+        [
+          [
+            "chicken",
+            "Chicken tenderloins",
+            1,
+            "lb"
+          ]
+        ]
+      ],
+      [
+        "Dairy & refrigerated",
+        [
+          [
+            "eggs",
+            "Eggs",
+            2,
+            "whole"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "cornstarch",
+            "Cornstarch",
+            1,
+            "cup"
+          ],
+          [
+            "salt",
+            "Salt",
+            0,
+            "taste"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            0,
+            "taste"
+          ],
+          [
+            "paprika",
+            "Paprika",
+            1,
+            "tsp"
+          ],
+          [
+            "mayo",
+            "Mayonnaise",
+            1,
+            "tbsp"
+          ],
+          [
+            "dijon",
+            "Dijon mustard",
+            1,
+            "tsp"
+          ],
+          [
+            "sesame",
+            "Sesame seeds",
+            0.25,
+            "cup"
+          ],
+          [
+            "oil",
+            "Neutral frying oil",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/latke-schnitzel-chicken-fingers/",
+    "image": "images/latke-schnitzel-chicken-fingers.svg",
+    "added": "2026-12-09",
+    "thumbnail": "https://i.ytimg.com/vi/-a-U8v2IFyY/hqdefault.jpg"
   }
 ];
