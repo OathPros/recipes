@@ -1357,5 +1357,178 @@ window.RECIPES = [
     "image": "images/fried-halloumi-burger.svg",
     "added": "2026-12-12",
     "thumbnail": "https://i.ytimg.com/vi/sLeIdyKkw08/hqdefault.jpg"
+  },
+  {
+    "id": "avocado-lime-chicken-pasta",
+    "title": "Avocado Lime Chicken Pasta Meal Prep",
+    "description": "One-pan baked chicken and rotini with corn, cherry tomatoes and a creamy avocado cilantro lime sauce.",
+    "prep": 15,
+    "cook": 45,
+    "marinate": 0,
+    "difficulty": 3,
+    "serves": 6,
+    "protein": "Chicken",
+    "cuisine": "Tex-Mex-inspired",
+    "method": "Oven",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "High protein",
+      "Meal prep",
+      "Pasta",
+      "One pan",
+      "Avocado",
+      "Cilantro lime"
+    ],
+    "video": "https://youtube.com/shorts/tnPMwdUKqSg?si=VUBO3nTJquNqcHve",
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "tomatoes",
+            "Cherry tomatoes",
+            1,
+            "cup"
+          ],
+          [
+            "onion",
+            "Red onion",
+            0.5,
+            "whole"
+          ],
+          [
+            "avocado",
+            "Large ripe avocado",
+            1,
+            "whole"
+          ],
+          [
+            "cilantro",
+            "Fresh cilantro",
+            0.25,
+            "cup"
+          ],
+          [
+            "limejuice",
+            "Fresh lime juice",
+            2,
+            "tbsp"
+          ],
+          [
+            "garlic",
+            "Garlic",
+            2,
+            "clove"
+          ]
+        ]
+      ],
+      [
+        "Meat",
+        [
+          [
+            "chicken",
+            "Chicken breast",
+            2,
+            "lb"
+          ]
+        ]
+      ],
+      [
+        "Frozen",
+        [
+          [
+            "corn",
+            "Corn",
+            1,
+            "cup"
+          ]
+        ]
+      ],
+      [
+        "Dairy & refrigerated",
+        [
+          [
+            "yogurt",
+            "Nonfat Greek yogurt",
+            1,
+            "cup"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "pasta",
+            "Dry rotini pasta",
+            8,
+            "oz"
+          ],
+          [
+            "broth",
+            "Unsalted chicken broth",
+            1.5,
+            "cup"
+          ],
+          [
+            "oil",
+            "Olive oil",
+            1,
+            "tbsp"
+          ],
+          [
+            "paprika",
+            "Smoked paprika",
+            2,
+            "tsp"
+          ],
+          [
+            "garlicpowder",
+            "Garlic powder",
+            2,
+            "tsp"
+          ],
+          [
+            "chilipowder",
+            "Chili powder",
+            2,
+            "tsp"
+          ],
+          [
+            "onionpowder",
+            "Onion powder",
+            1,
+            "tsp"
+          ],
+          [
+            "cumin",
+            "Ground cumin",
+            1,
+            "tsp"
+          ],
+          [
+            "salt",
+            "Salt",
+            1.5,
+            "tsp"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            0.75,
+            "tsp"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/avocado-lime-chicken-pasta/",
+    "image": "images/avocado-lime-chicken-pasta.svg",
+    "added": "2026-12-12",
+    "thumbnail": "https://i.ytimg.com/vi/tnPMwdUKqSg/hqdefault.jpg"
   }
 ];
