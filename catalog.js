@@ -1208,5 +1208,154 @@ window.RECIPES = [
     "image": "images/crispy-halloumi-flatbread.svg",
     "added": "2026-12-12",
     "thumbnail": "https://i.ytimg.com/vi/XbG0_7CLsKE/hqdefault.jpg"
+  },
+  {
+    "id": "fried-halloumi-burger",
+    "title": "Fried Halloumi Burger with Roasted Pepper Sauce",
+    "description": "Crispy panko-breaded halloumi, roasted pepper and tomato sauce, garlic mayo and fresh arugula on toasted brioche.",
+    "prep": 20,
+    "cook": 25,
+    "marinate": 0,
+    "difficulty": 4,
+    "serves": 2,
+    "protein": "Halloumi",
+    "cuisine": "Mediterranean-inspired",
+    "method": "Stovetop + oven",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Meatless",
+      "Burger",
+      "Comfort food",
+      "Crispy",
+      "Homemade sauce"
+    ],
+    "video": "https://youtube.com/shorts/sLeIdyKkw08?si=hynrAn3D_35f30ei",
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "redpepper",
+            "Red bell pepper",
+            1,
+            "whole"
+          ],
+          [
+            "greenpepper",
+            "Green bell pepper",
+            1,
+            "whole"
+          ],
+          [
+            "onion",
+            "Onions",
+            1,
+            "whole"
+          ],
+          [
+            "tomato",
+            "Tomatoes",
+            4,
+            "whole"
+          ],
+          [
+            "garlic",
+            "Garlic",
+            4,
+            "clove"
+          ],
+          [
+            "arugula",
+            "Arugula",
+            1,
+            "handful"
+          ]
+        ]
+      ],
+      [
+        "Dairy & refrigerated",
+        [
+          [
+            "halloumi",
+            "Halloumi",
+            250,
+            "g"
+          ],
+          [
+            "pasteurizedegg",
+            "Pasteurized shell eggs (for yolks)",
+            1,
+            "whole"
+          ],
+          [
+            "egg",
+            "Eggs",
+            1,
+            "whole"
+          ]
+        ]
+      ],
+      [
+        "Bakery",
+        [
+          [
+            "buns",
+            "Brioche buns",
+            2,
+            "whole"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "oliveoil",
+            "Olive oil",
+            0.25,
+            "cup"
+          ],
+          [
+            "mustard",
+            "Mustard",
+            1,
+            "tsp"
+          ],
+          [
+            "vegetableoil",
+            "Vegetable oil",
+            0.625,
+            "cup"
+          ],
+          [
+            "panko",
+            "Panko breadcrumbs",
+            1,
+            "cup"
+          ],
+          [
+            "salt",
+            "Salt",
+            0,
+            "taste"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/fried-halloumi-burger/",
+    "image": "images/fried-halloumi-burger.svg",
+    "added": "2026-12-12",
+    "thumbnail": "https://i.ytimg.com/vi/sLeIdyKkw08/hqdefault.jpg"
   }
 ];
