@@ -1070,5 +1070,143 @@ window.RECIPES = [
     "image": "images/latke-schnitzel-chicken-fingers.svg",
     "added": "2026-12-09",
     "thumbnail": "https://i.ytimg.com/vi/-a-U8v2IFyY/hqdefault.jpg"
+  },
+  {
+    "id": "crispy-halloumi-flatbread",
+    "title": "Crispy Halloumi Flatbread with Tzatziki",
+    "description": "Golden pan-fried halloumi, fresh cucumber-tomato salad and homemade dill tzatziki wrapped in a soft flatbread.",
+    "prep": 25,
+    "cook": 5,
+    "marinate": 0,
+    "difficulty": 2,
+    "serves": 1,
+    "protein": "Halloumi",
+    "cuisine": "Mediterranean-inspired",
+    "method": "Stovetop",
+    "seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "tags": [
+      "Meatless",
+      "Quick",
+      "Lunch",
+      "Dinner",
+      "Flatbread",
+      "Fresh",
+      "Soaking required"
+    ],
+    "video": "https://youtube.com/shorts/XbG0_7CLsKE?si=2ZTgUw4I2adF2Wy2",
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "cucumber",
+            "Cucumber",
+            0.6,
+            "whole"
+          ],
+          [
+            "tomato",
+            "Large tomato",
+            0.5,
+            "whole"
+          ],
+          [
+            "onion",
+            "Red onion",
+            0.5,
+            "whole"
+          ],
+          [
+            "garlic",
+            "Garlic",
+            1,
+            "clove"
+          ],
+          [
+            "lemonjuice",
+            "Lemon juice",
+            1,
+            "tbsp"
+          ],
+          [
+            "dill",
+            "Fresh dill",
+            1,
+            "tsp"
+          ],
+          [
+            "parsley",
+            "Fresh parsley",
+            1,
+            "tbsp"
+          ]
+        ]
+      ],
+      [
+        "Dairy & refrigerated",
+        [
+          [
+            "halloumi",
+            "Halloumi",
+            100,
+            "g"
+          ],
+          [
+            "yogurt",
+            "Greek yogurt",
+            2,
+            "tbsp"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "flatbread",
+            "Flatbread",
+            1,
+            "whole"
+          ],
+          [
+            "oil",
+            "Extra virgin olive oil",
+            1,
+            "tbsp"
+          ],
+          [
+            "oregano",
+            "Dried oregano",
+            0.5,
+            "tsp"
+          ],
+          [
+            "chilli",
+            "Chilli flakes",
+            0.125,
+            "tsp"
+          ],
+          [
+            "salt",
+            "Salt",
+            0,
+            "taste"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/crispy-halloumi-flatbread/",
+    "image": "images/crispy-halloumi-flatbread.svg",
+    "added": "2026-12-12",
+    "thumbnail": "https://i.ytimg.com/vi/XbG0_7CLsKE/hqdefault.jpg"
   }
 ];
