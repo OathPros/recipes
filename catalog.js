@@ -1855,5 +1855,96 @@ window.RECIPES = [
     "image": "images/healthy-beef-cottage-pie.svg",
     "added": "2026-12-14",
     "thumbnail": "https://i.ytimg.com/vi/JlHujZhDS6o/hqdefault.jpg"
+  },
+  {
+    "id": "oven-baked-matbucha",
+    "title": "Oven-Baked Matbucha",
+    "description": "Vine-ripe tomatoes, red pepper and garlic roast down to a thick, jammy spread with sweet paprika and a kick from serrano chiles.",
+    "prep": 15,
+    "cook": 90,
+    "marinate": 0,
+    "difficulty": 3,
+    "serves": 12,
+    "protein": "Vegetarian",
+    "cuisine": "Moroccan",
+    "method": "Oven",
+    "seasons": [
+      "Summer",
+      "Fall"
+    ],
+    "tags": [
+      "Dip",
+      "Spread",
+      "Spicy",
+      "Vegan",
+      "Make ahead",
+      "Freezer friendly",
+      "Sivan’s Kitchen"
+    ],
+    "video": "https://youtube.com/shorts/AouGfgpNAEs?si=VsGkROsrK5oNhnD1",
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "tomatoes",
+            "Vine-ripe tomatoes",
+            12,
+            "whole"
+          ],
+          [
+            "pepper",
+            "Red bell pepper",
+            1,
+            "whole"
+          ],
+          [
+            "serranos",
+            "Serrano chiles",
+            10,
+            "whole"
+          ],
+          [
+            "garlic",
+            "Peeled garlic cloves",
+            1,
+            "handful"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "oil",
+            "Olive oil",
+            1,
+            "cup"
+          ],
+          [
+            "paprika",
+            "Sweet paprika",
+            0.25,
+            "cup"
+          ],
+          [
+            "sugar",
+            "Sugar",
+            0.25,
+            "cup"
+          ],
+          [
+            "salt",
+            "Salt",
+            1,
+            "heaping tbsp"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/oven-baked-matbucha/",
+    "image": "images/oven-baked-matbucha.svg",
+    "added": "2026-12-14",
+    "thumbnail": "https://i.ytimg.com/vi/AouGfgpNAEs/hqdefault.jpg"
   }
 ];
