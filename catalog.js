@@ -1530,5 +1530,150 @@ window.RECIPES = [
     "image": "images/avocado-lime-chicken-pasta.svg",
     "added": "2026-12-12",
     "thumbnail": "https://i.ytimg.com/vi/tnPMwdUKqSg/hqdefault.jpg"
+  },
+  {
+    "id": "stuffed-onions-short-ribs",
+    "title": "Stuffed Onions with Short Ribs",
+    "description": "Tender onion rolls filled with herbed rice, slow-braised over seared beef short ribs in a sweet-tart pomegranate and date molasses sauce.",
+    "prep": 45,
+    "cook": 150,
+    "marinate": 0,
+    "difficulty": 6,
+    "serves": 6,
+    "protein": "Beef",
+    "cuisine": "Middle Eastern-inspired",
+    "method": "Stovetop + oven",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "tags": [
+      "Comfort food",
+      "Special occasion",
+      "Slow cooked",
+      "Rice",
+      "Stuffed vegetables",
+      "Braising",
+      "Family dinner"
+    ],
+    "video": "https://youtube.com/shorts/azmzrbbBy4U?si=GcqHUy9WBnyk8VyW",
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "onionlarge",
+            "Large onions",
+            6,
+            "whole"
+          ],
+          [
+            "onionsmall",
+            "Small onion",
+            1,
+            "whole"
+          ],
+          [
+            "tomato",
+            "Tomatoes",
+            2,
+            "whole"
+          ],
+          [
+            "parsley",
+            "Fresh parsley",
+            0.5,
+            "cup"
+          ],
+          [
+            "mint",
+            "Fresh mint",
+            0.25,
+            "cup"
+          ],
+          [
+            "dill",
+            "Fresh dill",
+            0.25,
+            "cup"
+          ],
+          [
+            "lemonjuice",
+            "Fresh lemon juice",
+            2,
+            "tbsp"
+          ]
+        ]
+      ],
+      [
+        "Meat",
+        [
+          [
+            "short ribs",
+            "Thin-cut bone-in beef short ribs",
+            2,
+            "lb"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "rice",
+            "White rice",
+            1.5,
+            "cup"
+          ],
+          [
+            "paste",
+            "Tomato paste",
+            2,
+            "tbsp"
+          ],
+          [
+            "pomegranate",
+            "Pomegranate molasses",
+            4,
+            "tbsp"
+          ],
+          [
+            "date",
+            "Date molasses",
+            2,
+            "tbsp"
+          ],
+          [
+            "driedmint",
+            "Dried mint",
+            1,
+            "tsp"
+          ],
+          [
+            "oil",
+            "Olive oil",
+            0.25,
+            "cup"
+          ],
+          [
+            "salt",
+            "Salt",
+            0,
+            "taste"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/stuffed-onions-short-ribs/",
+    "image": "images/stuffed-onions-short-ribs.svg",
+    "added": "2026-12-13",
+    "thumbnail": "https://i.ytimg.com/vi/azmzrbbBy4U/hqdefault.jpg"
   }
 ];
