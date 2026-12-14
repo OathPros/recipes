@@ -99,7 +99,7 @@ a {
 }
 .logo img {
   width: 52px;
-  transform: rotate(-12deg);
+  height: auto; aspect-ratio: 1;
 }
 nav {
   gap: 32px;

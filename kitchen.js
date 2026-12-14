@@ -23,7 +23,7 @@ const K = (() => {
   const icon = (name) => `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[name]}"/></svg>`
   document.body.insertAdjacentHTML(
     'afterbegin',
-    `<div class="mast"><div class="frame"><a href="${root}./" class="logo"><img src="${root}favicon.svg" alt="">Kitchen</a><nav>${Object.keys(
+    `<div class="mast"><div class="frame"><a href="${root}./" class="logo"><img src="${root}favicon.svg?v=goblin" alt="">Kitchen</a><nav>${Object.keys(
       paths,
     )
       .slice(0, 3)
