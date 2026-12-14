@@ -1675,5 +1675,185 @@ window.RECIPES = [
     "image": "images/stuffed-onions-short-ribs.svg",
     "added": "2026-12-13",
     "thumbnail": "https://i.ytimg.com/vi/azmzrbbBy4U/hqdefault.jpg"
+  },
+  {
+    "id": "healthy-beef-cottage-pie",
+    "title": "Healthy Beef Cottage Pie Meal Prep",
+    "description": "Slow-braised chuck roast, mushrooms and carrots in a rich red wine gravy, topped with creamy Greek yogurt mashed potatoes.",
+    "prep": 20,
+    "cook": 240,
+    "marinate": 0,
+    "difficulty": 4,
+    "serves": 6,
+    "protein": "Beef",
+    "cuisine": "British-inspired",
+    "method": "Stovetop + oven",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "tags": [
+      "High protein",
+      "Meal prep",
+      "Comfort food",
+      "Slow cooked",
+      "Freezer-friendly",
+      "Potatoes",
+      "Cottage pie"
+    ],
+    "video": "https://youtube.com/shorts/JlHujZhDS6o?si=_XhhlfJyuhkyamV_",
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "onion",
+            "Yellow onion",
+            1,
+            "whole"
+          ],
+          [
+            "carrots",
+            "Carrots",
+            3,
+            "whole"
+          ],
+          [
+            "mushrooms",
+            "Baby bella mushrooms",
+            170,
+            "g"
+          ],
+          [
+            "garlic",
+            "Garlic",
+            3,
+            "clove"
+          ],
+          [
+            "thyme",
+            "Fresh thyme",
+            4,
+            "sprig"
+          ],
+          [
+            "potatoes",
+            "Yukon Gold potatoes",
+            910,
+            "g"
+          ],
+          [
+            "parsley",
+            "Fresh parsley",
+            0,
+            "taste"
+          ]
+        ]
+      ],
+      [
+        "Meat",
+        [
+          [
+            "beef",
+            "Beef chuck roast",
+            910,
+            "g"
+          ]
+        ]
+      ],
+      [
+        "Dairy & refrigerated",
+        [
+          [
+            "yogurt",
+            "Nonfat Greek yogurt",
+            120,
+            "mL"
+          ],
+          [
+            "milk",
+            "Skim milk",
+            60,
+            "mL"
+          ],
+          [
+            "butter",
+            "Butter",
+            14,
+            "g"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "paste",
+            "Tomato paste",
+            45,
+            "mL"
+          ],
+          [
+            "flour",
+            "All-purpose flour",
+            3,
+            "tbsp"
+          ],
+          [
+            "wine",
+            "Dry red wine",
+            180,
+            "mL"
+          ],
+          [
+            "broth",
+            "Unsalted beef broth",
+            120,
+            "mL"
+          ],
+          [
+            "worcestershire",
+            "Worcestershire sauce",
+            15,
+            "mL"
+          ],
+          [
+            "bay",
+            "Bay leaves",
+            2,
+            "whole"
+          ],
+          [
+            "salt",
+            "Salt",
+            10,
+            "mL"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            5,
+            "mL"
+          ],
+          [
+            "garlicpowder",
+            "Garlic powder",
+            5,
+            "mL"
+          ],
+          [
+            "paprika",
+            "Smoked paprika",
+            5,
+            "mL"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/healthy-beef-cottage-pie/",
+    "image": "images/healthy-beef-cottage-pie.svg",
+    "added": "2026-12-14",
+    "thumbnail": "https://i.ytimg.com/vi/JlHujZhDS6o/hqdefault.jpg"
   }
 ];
