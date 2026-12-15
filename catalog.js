@@ -2125,5 +2125,162 @@ window.RECIPES = [
     "image": "images/sheet-pan-fish-kebabs.svg",
     "added": "2026-12-15",
     "thumbnail": "https://i.ytimg.com/vi/7hWCZnKAPqE/hqdefault.jpg"
+  },
+  {
+    "id": "one-pot-chicken-and-pasta",
+    "title": "One Pot Chicken & Pasta",
+    "description": "Bowties cook in tomato broth with paprika chicken thighs and sweet onions. Serve with a crisp iceberg, cucumber and radish salad dressed with fresh lemon",
+    "prep": 5,
+    "cook": 24,
+    "marinate": 0,
+    "difficulty": 3,
+    "serves": 6,
+    "protein": "Chicken",
+    "cuisine": "Home cooking",
+    "method": "Stovetop",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "One pot",
+      "Bowties",
+      "Farfalle",
+      "Pasta",
+      "Quick dinner",
+      "Salad"
+    ],
+    "video": "https://youtube.com/shorts/X0TMuTu4k8g?is=R0z5YoHOaUWhBCxe",
+    "shopping": [
+      [
+        "Meat",
+        [
+          [
+            "chicken",
+            "Boneless skinless chicken thighs",
+            1.5,
+            "lb"
+          ]
+        ]
+      ],
+      [
+        "Produce",
+        [
+          [
+            "onion",
+            "Onion",
+            1,
+            "whole"
+          ],
+          [
+            "lettuce",
+            "Iceberg lettuce",
+            1,
+            "head"
+          ],
+          [
+            "cukes",
+            "Persian cucumbers",
+            3,
+            "whole"
+          ],
+          [
+            "pepper",
+            "Sweet yellow bell pepper",
+            1,
+            "whole"
+          ],
+          [
+            "radish",
+            "Radishes",
+            5,
+            "whole"
+          ],
+          [
+            "lemon",
+            "Fresh lemon juice",
+            0,
+            "taste"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "oil",
+            "Olive oil",
+            0.25,
+            "cup"
+          ],
+          [
+            "salt",
+            "Salt",
+            1,
+            "tsp"
+          ],
+          [
+            "paprika",
+            "Paprika",
+            1,
+            "tsp"
+          ],
+          [
+            "garlic",
+            "Garlic powder",
+            1,
+            "tsp"
+          ],
+          [
+            "black",
+            "Black pepper",
+            0.5,
+            "tsp"
+          ],
+          [
+            "pasta",
+            "Bowtie pasta",
+            16,
+            "oz"
+          ],
+          [
+            "broth",
+            "Chicken broth",
+            4,
+            "cup"
+          ],
+          [
+            "paste",
+            "Tomato paste",
+            0.5,
+            "cup"
+          ],
+          [
+            "saladoil",
+            "Extra olive oil for salad",
+            0,
+            "taste"
+          ],
+          [
+            "saltsalad",
+            "Extra salt for salad",
+            0,
+            "taste"
+          ],
+          [
+            "peppersalad",
+            "Extra black pepper for salad",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/one-pot-chicken-and-pasta/",
+    "image": "images/one-pot-chicken-and-pasta.svg",
+    "added": "2026-12-15",
+    "thumbnail": "https://i.ytimg.com/vi/X0TMuTu4k8g/hqdefault.jpg"
   }
 ];
