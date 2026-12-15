@@ -1946,5 +1946,184 @@ window.RECIPES = [
     "image": "images/oven-baked-matbucha.svg",
     "added": "2026-12-14",
     "thumbnail": "https://i.ytimg.com/vi/AouGfgpNAEs/hqdefault.jpg"
+  },
+  {
+    "id": "sheet-pan-fish-kebabs",
+    "title": "Easy Sheet Pan Fish Kebabs with Roasted Vegetables",
+    "description": "Paprika and fresh herbs season minced cod baked in a thin layer. Tuck the golden rectangles into warm pita with roasted peppers, onions and lemony tzatziki",
+    "prep": 25,
+    "cook": 30,
+    "marinate": 0,
+    "difficulty": 4,
+    "serves": 6,
+    "protein": "Fish",
+    "cuisine": "Mediterranean-inspired",
+    "method": "Oven",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Sheet pan",
+      "Cod",
+      "Pita",
+      "Tzatziki",
+      "Seafood",
+      "Kebabs"
+    ],
+    "video": "https://youtube.com/shorts/7hWCZnKAPqE?is=xWSGWfn76EaP3flN",
+    "shopping": [
+      [
+        "Seafood",
+        [
+          [
+            "fish",
+            "Cod or other firm white fish",
+            2,
+            "lb"
+          ]
+        ]
+      ],
+      [
+        "Produce",
+        [
+          [
+            "parsley",
+            "Parsley",
+            0.5,
+            "bunch"
+          ],
+          [
+            "cilantro",
+            "Cilantro",
+            0.5,
+            "bunch"
+          ],
+          [
+            "pepper",
+            "Red bell peppers",
+            2,
+            "whole"
+          ],
+          [
+            "red",
+            "Red onion",
+            1,
+            "whole"
+          ],
+          [
+            "garlic",
+            "Garlic",
+            4,
+            "clove"
+          ],
+          [
+            "onion",
+            "Onion",
+            1,
+            "whole"
+          ],
+          [
+            "serrano",
+            "Serrano peppers (4–5 per batch)",
+            5,
+            "whole"
+          ],
+          [
+            "cukes",
+            "Persian cucumbers",
+            3,
+            "whole"
+          ],
+          [
+            "mint",
+            "Mint",
+            0.25,
+            "bunch"
+          ],
+          [
+            "dill",
+            "Dill",
+            0.25,
+            "bunch"
+          ],
+          [
+            "lemon",
+            "Lemon",
+            1,
+            "whole"
+          ]
+        ]
+      ],
+      [
+        "Dairy",
+        [
+          [
+            "yogurt",
+            "Greek yogurt",
+            1,
+            "cup"
+          ]
+        ]
+      ],
+      [
+        "Bakery",
+        [
+          [
+            "pita",
+            "Jumbo pitas",
+            6,
+            "whole"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "oil",
+            "Olive oil",
+            6,
+            "tbsp"
+          ],
+          [
+            "extra",
+            "Extra oil for the pan and vegetables",
+            0,
+            "taste"
+          ],
+          [
+            "paprika",
+            "Paprika",
+            1,
+            "tbsp"
+          ],
+          [
+            "salt",
+            "Salt (includes upper end for sauce)",
+            4,
+            "tsp"
+          ],
+          [
+            "black",
+            "Black pepper",
+            1,
+            "tsp"
+          ],
+          [
+            "flaky",
+            "Flaky salt",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/sheet-pan-fish-kebabs/",
+    "image": "images/sheet-pan-fish-kebabs.svg",
+    "added": "2026-12-15",
+    "thumbnail": "https://i.ytimg.com/vi/7hWCZnKAPqE/hqdefault.jpg"
   }
 ];
