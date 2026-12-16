@@ -16,6 +16,7 @@ const K = (() => {
     Recipes: 'M4 4h6q2 0 2 2v15q0-2-3-2H3V4z M12 6q0-2 3-2h6v15h-6q-3 0-3 2',
     Planner: 'M3 6h18v15H3z M7 3v5m10-5v5M3 11h18M12 13v6m-3-3h6',
     Shopping: 'M3 8h18l-2 13H5z M8 10V7a4 4 0 0 1 8 0v3',
+    Spices: 'M7 3h10v4H7z M8 7l-2 5v9h12v-9l-2-5 M6 13h12M10 10h.1m3.9 0h.1',
     Save: 'M6 3h12v18l-6-4-6 4z',
     Search: 'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0m-2 5 6 6',
     Filters: 'M3 7h5m4 0h9M3 17h9m4 0h5M8 4h4v6H8zM12 14h4v6h-4z',
@@ -26,10 +27,10 @@ const K = (() => {
     `<div class="mast"><div class="frame"><a href="${root}./" class="logo"><img src="${root}favicon.svg?v=goblin" alt="">Kitchen</a><nav>${Object.keys(
       paths,
     )
-      .slice(0, 3)
+      .slice(0, 4)
       .map(
         (n) =>
-          `<a href="${root}${n === 'Recipes' ? './' : n.toLowerCase() + '/'}" ${page === n ? 'aria-current="page"' : ''}>${icon(n)}${n}</a>`,
+          `<a href="${root}${n === 'Spices' ? 'recipes/spice-mixes/' : n === 'Recipes' ? './' : n.toLowerCase() + '/'}" ${page === n ? 'aria-current="page"' : ''}>${icon(n)}${n}</a>`,
       )
       .join('')}</nav></div></div><dialog id="popup"></dialog><div id="notice" role="status"></div>`,
   )
