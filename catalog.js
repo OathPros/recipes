@@ -2419,5 +2419,178 @@ window.RECIPES = [
     "image": "images/egg-roll-dip.svg",
     "added": "2026-12-16",
     "thumbnail": "https://i.ytimg.com/vi/7y-MzD_6wn4/hqdefault.jpg"
+  },
+  {
+    "id": "crispy-bolognese-wontons",
+    "title": "Crispy Bolognese Wontons with Nacho Cheese Sauce",
+    "description": "Pinch beef Bolognese and a cube of Red Leicester into little wonton parcels, fry until crisp and dip into warm three-cheese sauce",
+    "prep": 35,
+    "cook": 55,
+    "marinate": 0,
+    "difficulty": 6,
+    "serves": 6,
+    "protein": "Beef",
+    "cuisine": "Fusion",
+    "method": "Stovetop",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Appetizers",
+      "Party food",
+      "Wontons",
+      "Fried"
+    ],
+    "video": "https://youtube.com/shorts/vLUPhwuv9jI?is=fFiUCjwpgFY26CzC",
+    "shopping": [
+      [
+        "Bolognese",
+        [
+          [
+            "olive",
+            "Olive oil",
+            1,
+            "tbsp"
+          ],
+          [
+            "onion",
+            "Onion",
+            30,
+            "g"
+          ],
+          [
+            "carrot",
+            "Carrot",
+            15,
+            "g"
+          ],
+          [
+            "celery",
+            "Celery",
+            15,
+            "g"
+          ],
+          [
+            "beef",
+            "Ground beef",
+            150,
+            "g"
+          ],
+          [
+            "paprika",
+            "Paprika, divided",
+            0.75,
+            "tsp"
+          ],
+          [
+            "salt",
+            "Salt",
+            0,
+            "taste"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            0,
+            "taste"
+          ],
+          [
+            "paste",
+            "Tomato paste",
+            1,
+            "tbsp"
+          ],
+          [
+            "garlic",
+            "Garlic",
+            2,
+            "clove"
+          ],
+          [
+            "tomatoes",
+            "Canned chopped tomatoes",
+            200,
+            "g"
+          ],
+          [
+            "stock",
+            "Beef stock",
+            30,
+            "ml"
+          ]
+        ]
+      ],
+      [
+        "Nacho cheese sauce",
+        [
+          [
+            "butter",
+            "Butter",
+            15,
+            "g"
+          ],
+          [
+            "flour",
+            "All-purpose flour",
+            15,
+            "g"
+          ],
+          [
+            "milk",
+            "Milk",
+            180,
+            "ml"
+          ],
+          [
+            "cream",
+            "Double cream or 35% whipping cream",
+            30,
+            "ml"
+          ],
+          [
+            "parm",
+            "Parmesan",
+            20,
+            "g"
+          ],
+          [
+            "american",
+            "American cheese",
+            40,
+            "g"
+          ]
+        ]
+      ],
+      [
+        "Wontons and sauce",
+        [
+          [
+            "red",
+            "Red Leicester, divided",
+            132,
+            "g"
+          ],
+          [
+            "wrap",
+            "Wonton wrappers",
+            36,
+            "whole"
+          ],
+          [
+            "oil",
+            "Neutral frying oil",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/crispy-bolognese-wontons/",
+    "image": "images/crispy-bolognese-wontons.svg",
+    "added": "2026-12-16",
+    "thumbnail": "https://i.ytimg.com/vi/vLUPhwuv9jI/hqdefault.jpg"
   }
 ];
