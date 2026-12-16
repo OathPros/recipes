@@ -2592,5 +2592,108 @@ window.RECIPES = [
     "image": "images/crispy-bolognese-wontons.svg",
     "added": "2026-12-16",
     "thumbnail": "https://i.ytimg.com/vi/vLUPhwuv9jI/hqdefault.jpg"
+  },
+  {
+    "id": "crispy-garlic-herb-potatoes",
+    "title": "The Crispiest Garlic-Herb Potatoes",
+    "description": "Roast rough-edged Yukon Golds in hot olive oil, then toss them with fresh garlic, parsley, rosemary and thyme just before serving",
+    "prep": 25,
+    "cook": 75,
+    "marinate": 0,
+    "difficulty": 3,
+    "serves": 6,
+    "protein": "Vegetarian",
+    "cuisine": "International",
+    "method": "Oven",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Sides",
+      "Potatoes",
+      "Roasted",
+      "Vegan",
+      "Garlic"
+    ],
+    "video": "https://youtube.com/shorts/vkXrrwDCiv4?is=EobMCzzLL71HkE1D",
+    "shopping": [
+      [
+        "Roast potatoes",
+        [
+          [
+            "potatoes",
+            "Medium Yukon Gold potatoes",
+            8,
+            "whole"
+          ],
+          [
+            "salt",
+            "Salt",
+            1,
+            "tbsp"
+          ],
+          [
+            "soda",
+            "Baking soda",
+            1,
+            "tsp"
+          ],
+          [
+            "oil",
+            "Light olive oil, divided",
+            0.75,
+            "cup"
+          ]
+        ]
+      ],
+      [
+        "Garlic-herb finish",
+        [
+          [
+            "thyme",
+            "Fresh thyme",
+            3,
+            "sprig"
+          ],
+          [
+            "rosemary",
+            "Fresh rosemary",
+            3,
+            "sprig"
+          ],
+          [
+            "parsley",
+            "Flat-leaf parsley",
+            0.5,
+            "bunch"
+          ],
+          [
+            "garlic",
+            "Garlic",
+            3,
+            "clove"
+          ],
+          [
+            "flaky",
+            "Flaky salt",
+            0,
+            "taste"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/crispy-garlic-herb-potatoes/",
+    "image": "images/crispy-garlic-herb-potatoes.jpg",
+    "added": "2026-12-16",
+    "thumbnail": "https://i.ytimg.com/vi/vkXrrwDCiv4/hqdefault.jpg"
   }
 ];
