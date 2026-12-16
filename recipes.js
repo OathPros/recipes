@@ -20,6 +20,7 @@
     Easy: (r) => r.difficulty <= 4,
     'One pan': (r) =>
       /sheet pan|one.pan|one.pot|one.skillet/i.test([r.method, r.description, ...r.tags].join(' ')),
+    Appetizers: (r) => r.tags.includes('Appetizers'),
     Saved: (r) => saved(r.id),
   }
   const active = new Set()

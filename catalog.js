@@ -2282,5 +2282,142 @@ window.RECIPES = [
     "image": "images/one-pot-chicken-and-pasta.svg",
     "added": "2026-12-15",
     "thumbnail": "https://i.ytimg.com/vi/X0TMuTu4k8g/hqdefault.jpg"
+  },
+  {
+    "id": "egg-roll-dip",
+    "title": "Egg Roll Dip with Crispy Wonton Chips",
+    "description": "Scoop up browned pork, finely chopped cabbage and sweet chili cream cheese with freshly fried wonton chips",
+    "prep": 15,
+    "cook": 15,
+    "marinate": 0,
+    "difficulty": 4,
+    "serves": 6,
+    "protein": "Pork",
+    "cuisine": "Chinese-American",
+    "method": "Stovetop",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Appetizers",
+      "Egg roll nachos",
+      "Dip",
+      "Party food"
+    ],
+    "video": "https://youtube.com/shorts/7y-MzD_6wn4?is=WqbFk7keBPYbrYPF",
+    "shopping": [
+      [
+        "Pork and vegetables",
+        [
+          [
+            "pork",
+            "Ground pork",
+            1,
+            "lb"
+          ],
+          [
+            "garlic",
+            "Garlic",
+            2,
+            "clove"
+          ],
+          [
+            "ginger",
+            "Grated ginger",
+            0.5,
+            "tsp"
+          ],
+          [
+            "greenonion",
+            "Green onions, divided",
+            4,
+            "whole"
+          ],
+          [
+            "green",
+            "Green cabbage",
+            0.25,
+            "head"
+          ],
+          [
+            "red",
+            "Red cabbage",
+            0.25,
+            "head"
+          ],
+          [
+            "carrot",
+            "Small carrot",
+            1,
+            "whole"
+          ]
+        ]
+      ],
+      [
+        "Sauce and finish",
+        [
+          [
+            "soy",
+            "Soy sauce, divided",
+            4,
+            "tbsp"
+          ],
+          [
+            "chili",
+            "Sweet chili sauce",
+            3,
+            "tbsp"
+          ],
+          [
+            "vinegar",
+            "Vinegar",
+            2,
+            "tbsp"
+          ],
+          [
+            "sesameoil",
+            "Sesame oil",
+            1,
+            "tbsp"
+          ],
+          [
+            "cream",
+            "Cream cheese, softened (est.)",
+            8,
+            "oz"
+          ],
+          [
+            "seeds",
+            "Toasted sesame seeds",
+            0,
+            "taste"
+          ]
+        ]
+      ],
+      [
+        "Chips",
+        [
+          [
+            "wrap",
+            "Wonton wrappers (est.)",
+            24,
+            "whole"
+          ],
+          [
+            "oil",
+            "Neutral oil for frying and sautéing",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ],
+    "path": "recipes/egg-roll-dip/",
+    "image": "images/egg-roll-dip.svg",
+    "added": "2026-12-16",
+    "thumbnail": "https://i.ytimg.com/vi/7y-MzD_6wn4/hqdefault.jpg"
   }
 ];
