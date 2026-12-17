@@ -2699,7 +2699,7 @@ window.RECIPES = [
   {
     "id": "loaded-crockpot-queso",
     "title": "Loaded queso and smoky chipotle beef",
-    "description": "A mild black bean and charred corn queso with quick pickled onions and optional chipotle beef served separately",
+    "description": "Mild black bean and charred corn queso with pickled onions, Mexican veggie ground round and optional chipotle beef served on the side",
     "prep": 50,
     "cook": 240,
     "marinate": 0,
@@ -2872,6 +2872,17 @@ window.RECIPES = [
             "Salt",
             1.5,
             "tsp"
+          ]
+        ]
+      ],
+      [
+        "Vegetarian topping",
+        [
+          [
+            "yves",
+            "Yves Mexican Veggie Ground Round (340 g packs)",
+            2,
+            "whole"
           ]
         ]
       ],
