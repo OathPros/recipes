@@ -2723,7 +2723,7 @@ window.RECIPES = [
       "Nachos"
     ],
     "video": null,
-    "image": "images/loaded-crockpot-queso.svg",
+    "image": "images/loaded-crockpot-queso.webp",
     "path": "recipes/loaded-crockpot-queso/",
     "added": "2026-12-17",
     "shopping": [
