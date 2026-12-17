@@ -3179,5 +3179,112 @@ window.RECIPES = [
         ]
       ]
     ]
+  },
+  {
+    "id": "bikini-bod-pizza-pocket",
+    "title": "Bikini Bod Pizza Pocket",
+    "description": "Ground chicken forms the crust around tomato sauce, mozzarella and fresh basil. A layer of Parmesan crisps under the broiler",
+    "prep": 15,
+    "cook": 25,
+    "marinate": 0,
+    "difficulty": 4,
+    "serves": 2,
+    "protein": "Chicken",
+    "cuisine": "Italian-inspired",
+    "method": "Oven",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "High protein",
+      "Pizza",
+      "Lunch",
+      "Dinner"
+    ],
+    "video": "https://youtube.com/shorts/zP39kCIJOp8?is=AUkd_PEvJSlKKPSi",
+    "thumbnail": "https://i.ytimg.com/vi/zP39kCIJOp8/hqdefault.jpg",
+    "image": "images/bikini-bod-pizza-pocket.svg",
+    "path": "recipes/bikini-bod-pizza-pocket/",
+    "added": "2026-12-17",
+    "shopping": [
+      [
+        "Chicken crust",
+        [
+          [
+            "chicken",
+            "Ground chicken breast",
+            1,
+            "lb"
+          ],
+          [
+            "salt",
+            "Salt",
+            1,
+            "pinch"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            1,
+            "pinch"
+          ],
+          [
+            "italian",
+            "Italian seasoning",
+            1,
+            "tsp"
+          ],
+          [
+            "garlic",
+            "Garlic powder",
+            1,
+            "tsp"
+          ]
+        ]
+      ],
+      [
+        "Filling",
+        [
+          [
+            "sauce",
+            "Tomato sauce",
+            0.5,
+            "cup"
+          ],
+          [
+            "mozz",
+            "Shredded part-skim mozzarella",
+            0.5,
+            "cup"
+          ],
+          [
+            "basil",
+            "Fresh basil leaves",
+            6,
+            "whole"
+          ]
+        ]
+      ],
+      [
+        "Coating",
+        [
+          [
+            "parm",
+            "Finely grated Parmesan",
+            0.5,
+            "cup"
+          ],
+          [
+            "oil",
+            "Avocado oil spray",
+            1,
+            "taste"
+          ]
+        ]
+      ]
+    ]
   }
 ];
