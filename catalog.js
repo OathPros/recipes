@@ -2695,5 +2695,316 @@ window.RECIPES = [
     "image": "images/crispy-garlic-herb-potatoes.jpg",
     "added": "2026-12-16",
     "thumbnail": "https://i.ytimg.com/vi/vkXrrwDCiv4/hqdefault.jpg"
+  },
+  {
+    "id": "loaded-crockpot-queso",
+    "title": "Loaded queso and smoky chipotle beef",
+    "description": "A mild black bean and charred corn queso with quick pickled onions and optional chipotle beef served separately",
+    "prep": 50,
+    "cook": 240,
+    "marinate": 0,
+    "difficulty": 2,
+    "serves": 12,
+    "protein": "Black beans",
+    "cuisine": "Tex-Mex",
+    "method": "Crock-Pot",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring",
+      "Summer"
+    ],
+    "tags": [
+      "Crock-Pot meals",
+      "Crockpot",
+      "Slow cooker",
+      "Potluck",
+      "Make ahead",
+      "Nachos"
+    ],
+    "video": null,
+    "image": "images/loaded-crockpot-queso.svg",
+    "path": "recipes/loaded-crockpot-queso/",
+    "added": "2026-12-17",
+    "shopping": [
+      [
+        "Vegetarian queso",
+        [
+          [
+            "jack",
+            "Monterey Jack",
+            450,
+            "g"
+          ],
+          [
+            "cheddar",
+            "Sharp cheddar",
+            200,
+            "g"
+          ],
+          [
+            "processed",
+            "Velveeta-style processed cheese",
+            250,
+            "g"
+          ],
+          [
+            "cream",
+            "Cream cheese",
+            250,
+            "g"
+          ],
+          [
+            "milk",
+            "Evaporated milk (354 mL cans, unsweetened)",
+            2,
+            "whole"
+          ],
+          [
+            "beans",
+            "Black beans (540 mL cans)",
+            2,
+            "whole"
+          ],
+          [
+            "rotel",
+            "Mild Rotel tomatoes and green chilies (284 g cans)",
+            2,
+            "whole"
+          ],
+          [
+            "corn",
+            "Corn (341 mL can)",
+            1,
+            "whole"
+          ],
+          [
+            "oil",
+            "Neutral oil",
+            1,
+            "tsp"
+          ],
+          [
+            "jal",
+            "Jalapeños",
+            2,
+            "whole"
+          ],
+          [
+            "garlic",
+            "Garlic",
+            4,
+            "clove"
+          ],
+          [
+            "lime",
+            "Lime",
+            1,
+            "whole"
+          ],
+          [
+            "starch",
+            "Cornstarch",
+            1,
+            "tbsp"
+          ],
+          [
+            "pap",
+            "Smoked paprika",
+            2,
+            "tsp"
+          ],
+          [
+            "cumin",
+            "Ground cumin",
+            2,
+            "tsp"
+          ],
+          [
+            "onion",
+            "Onion powder",
+            1,
+            "tsp"
+          ],
+          [
+            "chili",
+            "Chili powder",
+            1,
+            "tsp"
+          ],
+          [
+            "pep",
+            "Black pepper",
+            0.5,
+            "tsp"
+          ],
+          [
+            "extra",
+            "Whole milk for thinning",
+            0,
+            "taste"
+          ]
+        ]
+      ],
+      [
+        "Quick pickled onions",
+        [
+          [
+            "red",
+            "Large red onion",
+            1,
+            "whole"
+          ],
+          [
+            "vinegar",
+            "White vinegar",
+            125,
+            "mL"
+          ],
+          [
+            "sugar",
+            "Sugar",
+            1,
+            "tbsp"
+          ],
+          [
+            "salt",
+            "Salt",
+            1.5,
+            "tsp"
+          ]
+        ]
+      ],
+      [
+        "Optional chipotle beef",
+        [
+          [
+            "beef",
+            "Lean ground beef",
+            750,
+            "g"
+          ],
+          [
+            "yellow",
+            "Large yellow onion",
+            1,
+            "whole"
+          ],
+          [
+            "bg",
+            "Garlic",
+            3,
+            "clove"
+          ],
+          [
+            "chip",
+            "Chipotle peppers in adobo (small can)",
+            1,
+            "whole"
+          ],
+          [
+            "paste",
+            "Tomato paste",
+            2,
+            "tbsp"
+          ],
+          [
+            "stock",
+            "Beef broth",
+            125,
+            "mL"
+          ],
+          [
+            "bl",
+            "Lime",
+            1,
+            "whole"
+          ],
+          [
+            "bp",
+            "Smoked paprika",
+            2,
+            "tsp"
+          ],
+          [
+            "bc",
+            "Ground cumin",
+            2,
+            "tsp"
+          ],
+          [
+            "oreg",
+            "Mexican oregano",
+            1,
+            "tsp"
+          ],
+          [
+            "bch",
+            "Chili powder",
+            1,
+            "tsp"
+          ],
+          [
+            "bs",
+            "Salt",
+            0.75,
+            "tsp"
+          ],
+          [
+            "bpe",
+            "Black pepper",
+            0.5,
+            "tsp"
+          ]
+        ]
+      ],
+      [
+        "To serve",
+        [
+          [
+            "chips",
+            "Sturdy tortilla chips (250–300 g bags)",
+            3,
+            "whole"
+          ],
+          [
+            "tort",
+            "Small flour tortillas without lard",
+            20,
+            "whole"
+          ],
+          [
+            "green",
+            "Green onions",
+            1,
+            "bunch"
+          ],
+          [
+            "herb",
+            "Cilantro",
+            1,
+            "bunch"
+          ],
+          [
+            "sour",
+            "Sour cream",
+            500,
+            "mL"
+          ],
+          [
+            "guac",
+            "Guacamole",
+            450,
+            "g"
+          ],
+          [
+            "hot",
+            "Hot sauce",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ]
   }
 ];

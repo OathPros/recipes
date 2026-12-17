@@ -21,9 +21,10 @@
     'One pan': (r) =>
       /sheet pan|one.pan|one.pot|one.skillet/i.test([r.method, r.description, ...r.tags].join(' ')),
     Appetizers: (r) => r.tags.includes('Appetizers'),
+    'Crock-Pot meals': (r) => /crock[ -]?pot|slow cooker/i.test([r.method, ...r.tags].join(' ')),
     Saved: (r) => saved(r.id),
   }
-  const active = new Set()
+  const active = new Set(location.hash === '#crockpot' ? ['Crock-Pot meals'] : [])
   $('main').innerHTML =
     `<h1 class="sr">Recipes</h1><div class="search">${icon('Search')}<input id="query" type="search" placeholder="Search recipes" aria-label="Search recipes and ingredients"><button id="filter" aria-expanded="false">${icon('Filters')}Filters</button></div>
     <div class="fields" id="fields" hidden>${Object.entries(fields)
