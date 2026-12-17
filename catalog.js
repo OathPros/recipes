@@ -3017,5 +3017,167 @@ window.RECIPES = [
         ]
       ]
     ]
+  },
+  {
+    "id": "sheet-pan-curry-chicken-rice",
+    "title": "Sheet pan curry chicken with carrot rice and cabbage slaw",
+    "description": "Roast chicken thighs on a rack so the juices season the basmati below. Serve with crunchy purple cabbage and cilantro slaw",
+    "prep": 15,
+    "cook": 45,
+    "marinate": 0,
+    "difficulty": 4,
+    "serves": 6,
+    "protein": "Chicken",
+    "cuisine": "Curry-inspired",
+    "method": "Sheet pan",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Sheet pan",
+      "Chicken thighs",
+      "Basmati rice",
+      "Slaw",
+      "Sivan’s Kitchen"
+    ],
+    "video": "https://youtube.com/shorts/hQGy3W9n7GY?is=a2pRAOlveTLz1fjQ",
+    "thumbnail": "https://i.ytimg.com/vi/hQGy3W9n7GY/hqdefault.jpg",
+    "image": "images/sheet-pan-curry-chicken-rice.svg",
+    "path": "recipes/sheet-pan-curry-chicken-rice/",
+    "added": "2026-12-17",
+    "shopping": [
+      [
+        "Chicken thighs",
+        [
+          [
+            "chicken",
+            "Boneless skinless chicken thighs",
+            2,
+            "lb"
+          ],
+          [
+            "oil",
+            "Cooking oil",
+            3,
+            "tbsp"
+          ],
+          [
+            "salt",
+            "Salt",
+            2,
+            "tsp"
+          ],
+          [
+            "curry",
+            "Curry powder",
+            2,
+            "tsp"
+          ],
+          [
+            "turmeric",
+            "Turmeric",
+            1,
+            "tsp"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            1,
+            "tsp"
+          ]
+        ]
+      ],
+      [
+        "Carrot curry rice",
+        [
+          [
+            "rice",
+            "Basmati rice",
+            2,
+            "cup"
+          ],
+          [
+            "carrot",
+            "Carrot",
+            1,
+            "whole"
+          ],
+          [
+            "rs",
+            "Salt",
+            2,
+            "tsp"
+          ],
+          [
+            "rc",
+            "Curry powder",
+            2,
+            "tsp"
+          ],
+          [
+            "rt",
+            "Turmeric",
+            1,
+            "tsp"
+          ],
+          [
+            "stock",
+            "Chicken stock or water",
+            4,
+            "cup"
+          ]
+        ]
+      ],
+      [
+        "Cabbage slaw",
+        [
+          [
+            "cabbage",
+            "Purple cabbage",
+            0.5,
+            "head"
+          ],
+          [
+            "onions",
+            "Green onions",
+            5,
+            "whole"
+          ],
+          [
+            "cilantro",
+            "Cilantro",
+            0.5,
+            "bunch"
+          ],
+          [
+            "vinegar",
+            "White vinegar",
+            0.25,
+            "cup"
+          ],
+          [
+            "olive",
+            "Olive oil",
+            0.25,
+            "cup"
+          ],
+          [
+            "ss",
+            "Salt",
+            2,
+            "tsp"
+          ],
+          [
+            "sugar",
+            "Sugar",
+            1,
+            "tbsp"
+          ]
+        ]
+      ]
+    ]
   }
 ];
