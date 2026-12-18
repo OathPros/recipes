@@ -3713,5 +3713,160 @@ window.RECIPES = [
         ]
       ]
     ]
+  },
+  {
+    "id": "vivaldi-butter-chicken",
+    "title": "I Made Butter Chicken",
+    "description": "Steve’s butter chicken starts with ginger, garlic and Kashmiri chilli. Fresh tomatoes and red onion cook down into a smooth sauce finished with butter, cream and dried fenugreek leaves",
+    "prep": 15,
+    "cook": 35,
+    "marinate": 0,
+    "difficulty": 3,
+    "serves": 4,
+    "protein": "Chicken",
+    "cuisine": "Indian",
+    "method": "Stovetop",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Dinner",
+      "Curry",
+      "Butter chicken",
+      "The Vivaldi Way"
+    ],
+    "video": "https://youtube.com/shorts/OmXdaTp2Hlc?is=uEMyYGMT01SP8Jmn",
+    "thumbnail": "https://i.ytimg.com/vi/OmXdaTp2Hlc/hqdefault.jpg",
+    "image": "images/vivaldi-butter-chicken.svg",
+    "path": "recipes/vivaldi-butter-chicken/",
+    "added": "2026-12-17",
+    "shopping": [
+      [
+        "Chicken and seasoning",
+        [
+          [
+            "chicken",
+            "Boneless skinless chicken breast",
+            2,
+            "lb"
+          ],
+          [
+            "paste",
+            "Ginger garlic paste",
+            1,
+            "tbsp"
+          ],
+          [
+            "turmeric",
+            "Turmeric",
+            0.25,
+            "tsp"
+          ],
+          [
+            "chilli",
+            "Kashmiri chilli powder (divided)",
+            3,
+            "tsp"
+          ],
+          [
+            "oil",
+            "Olive oil",
+            1,
+            "taste"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            1,
+            "taste"
+          ]
+        ]
+      ],
+      [
+        "Tomato sauce",
+        [
+          [
+            "onion",
+            "Red onion",
+            1,
+            "whole"
+          ],
+          [
+            "tomato",
+            "Medium tomatoes",
+            3,
+            "whole"
+          ],
+          [
+            "garlic",
+            "Garlic",
+            5,
+            "clove"
+          ],
+          [
+            "salt",
+            "Salt (plus extra for chicken)",
+            2,
+            "tsp"
+          ],
+          [
+            "sugar",
+            "Sugar",
+            1,
+            "tbsp"
+          ],
+          [
+            "garam",
+            "Garam masala",
+            0.5,
+            "tsp"
+          ],
+          [
+            "nuts",
+            "Cashews (optional)",
+            0.25,
+            "cup"
+          ],
+          [
+            "water",
+            "Water (up to)",
+            2,
+            "cup"
+          ]
+        ]
+      ],
+      [
+        "To finish",
+        [
+          [
+            "butter",
+            "Butter",
+            4,
+            "tbsp"
+          ],
+          [
+            "cream",
+            "Heavy cream",
+            0.25,
+            "cup"
+          ],
+          [
+            "methi",
+            "Kasuri methi (dried fenugreek leaves)",
+            1,
+            "tsp"
+          ],
+          [
+            "cilantro",
+            "Chopped cilantro",
+            0.25,
+            "cup"
+          ]
+        ]
+      ]
+    ]
   }
 ];
