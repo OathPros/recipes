@@ -3286,5 +3286,127 @@ window.RECIPES = [
         ]
       ]
     ]
+  },
+  {
+    "id": "tesco-kitchen-burrata",
+    "title": "Tesco Kitchen Burrata",
+    "description": "Scoop up creamy burrata and warm rose harissa oil with toasted sourdough. Chopped pistachios add crunch and lemon zest brightens each bite",
+    "prep": 7,
+    "cook": 3,
+    "marinate": 0,
+    "difficulty": 2,
+    "serves": 4,
+    "protein": "Cheese",
+    "cuisine": "Mediterranean-inspired",
+    "method": "Stovetop",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Appetizers",
+      "Dip",
+      "Party food",
+      "Christmas",
+      "Pistachios",
+      "Rose harissa"
+    ],
+    "video": "https://youtube.com/shorts/xEyi3SN0-iU?is=SsKXEsIGOKa-B5sf",
+    "thumbnail": "https://i.ytimg.com/vi/xEyi3SN0-iU/hqdefault.jpg",
+    "image": "images/tesco-kitchen-burrata.svg",
+    "path": "recipes/tesco-kitchen-burrata/",
+    "added": "2026-12-17",
+    "shopping": [
+      [
+        "Harissa oil",
+        [
+          [
+            "oil",
+            "Vegetable oil",
+            100,
+            "ml"
+          ],
+          [
+            "harissa",
+            "Rose harissa paste",
+            1,
+            "tbsp"
+          ],
+          [
+            "garlic",
+            "Garlic",
+            3,
+            "clove"
+          ],
+          [
+            "paprika",
+            "Smoked paprika",
+            0.5,
+            "tsp"
+          ],
+          [
+            "chilli",
+            "Chilli flakes",
+            0.5,
+            "tsp"
+          ],
+          [
+            "thyme",
+            "Fresh thyme",
+            4,
+            "sprig"
+          ],
+          [
+            "parm",
+            "Parmesan",
+            15,
+            "g"
+          ],
+          [
+            "nuts",
+            "Shelled pistachios",
+            25,
+            "g"
+          ],
+          [
+            "honey",
+            "Honey",
+            1,
+            "tsp"
+          ],
+          [
+            "lemon",
+            "Lemon for zest",
+            1,
+            "whole"
+          ],
+          [
+            "salt",
+            "Flaky sea salt",
+            1,
+            "pinch"
+          ]
+        ]
+      ],
+      [
+        "To serve",
+        [
+          [
+            "burrata",
+            "Large burrata",
+            1,
+            "whole"
+          ],
+          [
+            "bread",
+            "Sourdough",
+            1,
+            "taste"
+          ]
+        ]
+      ]
+    ]
   }
 ];
