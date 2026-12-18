@@ -3564,5 +3564,154 @@ window.RECIPES = [
         ]
       ]
     ]
+  },
+  {
+    "id": "butternut-chicken-mac-and-cheese",
+    "title": "Butternut Chicken Mac & Cheese",
+    "description": "Roasted butternut squash, garlic and onion blend into a creamy sauce for rigatoni and shredded chicken. Mild cheddar and Parmesan brown under the broiler",
+    "prep": 15,
+    "cook": 75,
+    "marinate": 0,
+    "difficulty": 4,
+    "serves": 6,
+    "protein": "Chicken",
+    "cuisine": "American",
+    "method": "Oven",
+    "seasons": [
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Dinner",
+      "Meal prep",
+      "High protein",
+      "Pasta",
+      "Butternut squash",
+      "Mac and cheese"
+    ],
+    "video": "https://youtube.com/shorts/mokl0FOjIn0?is=i7pqJHJ4uRFGzkpf",
+    "thumbnail": "https://i.ytimg.com/vi/mokl0FOjIn0/hqdefault.jpg",
+    "image": "images/butternut-chicken-mac-and-cheese.svg",
+    "path": "recipes/butternut-chicken-mac-and-cheese/",
+    "added": "2026-12-17",
+    "shopping": [
+      [
+        "Roasted vegetables",
+        [
+          [
+            "squash",
+            "Medium butternut squash",
+            1,
+            "whole"
+          ],
+          [
+            "garlic",
+            "Garlic bulb",
+            1,
+            "whole"
+          ],
+          [
+            "onion",
+            "Small yellow onion",
+            1,
+            "whole"
+          ],
+          [
+            "oil",
+            "Olive oil",
+            1,
+            "tbsp"
+          ],
+          [
+            "pap",
+            "Smoked paprika",
+            1,
+            "tsp"
+          ],
+          [
+            "gp",
+            "Garlic powder",
+            1,
+            "tsp"
+          ],
+          [
+            "op",
+            "Onion powder",
+            1,
+            "tsp"
+          ],
+          [
+            "salt",
+            "Salt",
+            0.5,
+            "tsp"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            0.5,
+            "tsp"
+          ]
+        ]
+      ],
+      [
+        "Chicken and pasta",
+        [
+          [
+            "chicken",
+            "Raw boneless skinless chicken breast",
+            32,
+            "oz"
+          ],
+          [
+            "pasta",
+            "Dry rigatoni",
+            10,
+            "oz"
+          ]
+        ]
+      ],
+      [
+        "Sauce and topping",
+        [
+          [
+            "cottage",
+            "Fat-free cottage cheese",
+            1,
+            "cup"
+          ],
+          [
+            "milk",
+            "Skim milk",
+            0.5,
+            "cup"
+          ],
+          [
+            "broth",
+            "No-salt-added bone broth",
+            0.5,
+            "cup"
+          ],
+          [
+            "sharp",
+            "Shredded reduced-fat sharp cheddar",
+            1.5,
+            "cup"
+          ],
+          [
+            "mild",
+            "Shredded mild cheddar",
+            0.5,
+            "cup"
+          ],
+          [
+            "parm",
+            "Grated Parmesan",
+            0.5,
+            "cup"
+          ]
+        ]
+      ]
+    ]
   }
 ];
