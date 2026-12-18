@@ -3408,5 +3408,161 @@ window.RECIPES = [
         ]
       ]
     ]
+  },
+  {
+    "id": "cheesy-taco-beef-pasta-bake",
+    "title": "Cheesy Taco Beef Pasta Bake",
+    "description": "Pasta shells bake in beef stock and passata while you brown the spiced beef. A blended cottage cheese sauce fills the shells under a golden cheddar crust",
+    "prep": 10,
+    "cook": 33,
+    "marinate": 0,
+    "difficulty": 3,
+    "serves": 4,
+    "protein": "Beef",
+    "cuisine": "Tex-Mex",
+    "method": "Oven",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Dinner",
+      "Meal prep",
+      "High protein",
+      "Pasta",
+      "Tacos"
+    ],
+    "video": "https://youtube.com/shorts/0hWHp0zGaD4?is=6_GbQtrigiUYJaAl",
+    "thumbnail": "https://i.ytimg.com/vi/0hWHp0zGaD4/hqdefault.jpg",
+    "image": "images/cheesy-taco-beef-pasta-bake.svg",
+    "path": "recipes/cheesy-taco-beef-pasta-bake/",
+    "added": "2026-12-17",
+    "shopping": [
+      [
+        "Pasta",
+        [
+          [
+            "shells",
+            "Dry pasta shells",
+            150,
+            "g"
+          ],
+          [
+            "stock",
+            "Beef stock",
+            240,
+            "ml"
+          ],
+          [
+            "passata",
+            "Tomato passata",
+            160,
+            "ml"
+          ]
+        ]
+      ],
+      [
+        "Taco beef",
+        [
+          [
+            "beef",
+            "Extra-lean ground beef (5% fat)",
+            600,
+            "g"
+          ],
+          [
+            "onion",
+            "Red onion",
+            0.3333333333333333,
+            "whole"
+          ],
+          [
+            "jal",
+            "Pickled jalapeños",
+            20,
+            "g"
+          ],
+          [
+            "chilli",
+            "Mild chilli powder",
+            2,
+            "tsp"
+          ],
+          [
+            "pap",
+            "Smoked paprika",
+            2,
+            "tsp"
+          ],
+          [
+            "cumin",
+            "Ground cumin",
+            1.3333333333333333,
+            "tsp"
+          ],
+          [
+            "garlic",
+            "Garlic powder",
+            2,
+            "tsp"
+          ],
+          [
+            "op",
+            "Onion powder",
+            0.6666666666666666,
+            "tsp"
+          ],
+          [
+            "salt",
+            "Salt",
+            1,
+            "taste"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            1,
+            "taste"
+          ]
+        ]
+      ],
+      [
+        "Sauce and finish",
+        [
+          [
+            "cheddar",
+            "Reduced-fat cheddar",
+            115,
+            "g"
+          ],
+          [
+            "cottage",
+            "Low-fat cottage cheese",
+            150,
+            "g"
+          ],
+          [
+            "yogurt",
+            "Plain Greek yogurt (0%)",
+            80,
+            "g"
+          ],
+          [
+            "lime",
+            "Lime",
+            0.6666666666666666,
+            "whole"
+          ],
+          [
+            "cilantro",
+            "Fresh cilantro",
+            1,
+            "taste"
+          ]
+        ]
+      ]
+    ]
   }
 ];
