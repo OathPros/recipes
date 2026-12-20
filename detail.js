@@ -2,7 +2,20 @@
   const { $, photo, recipe, collection, save, favorite, saved, icon, toast } = K
   const id = document.body.dataset.id,
     r = recipe(id)
-  $('plate').innerHTML = photo(r)
+  const plate = $('plate')
+  plate.innerHTML = photo(r)
+  if (r.video) {
+    const link = document.createElement('a')
+    link.className = 'recipe-video'
+    link.href = r.video
+    link.target = '_blank'
+    link.rel = 'noopener noreferrer'
+    link.setAttribute('aria-label', 'Watch Short for ' + r.title + ' on YouTube (opens in a new tab)')
+    const label = document.createElement('span')
+    label.textContent = 'Watch Short'
+    link.append(plate.querySelector('img'), label)
+    plate.append(link)
+  }
   function sync() {
     const n = Number($('servings').textContent)
     $('planLink').href = '../../planner/?recipe=' + id + '&servings=' + n

@@ -577,6 +577,41 @@ progress {
 .hero h1 {
   font-size: clamp(2.35rem, 4.4vw, 4.3rem);
 }
+.recipe-video {
+  position: relative;
+  display: block;
+  border-radius: 5px;
+}
+.recipe-video span {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(0, 0, 0, .82);
+  color: white;
+  border-radius: 5px;
+  padding: 7px 11px;
+  font-size: .875rem;
+  font-weight: 600;
+}
+.recipe-video span::before {
+  content: "";
+  border-block: 5px solid transparent;
+  border-left: 8px solid currentColor;
+}
+.recipe-video:hover span,
+.recipe-video:focus-visible span {
+  text-decoration: underline;
+}
+.recipe-video:focus-visible {
+  outline: 3px solid #183a37;
+  outline-offset: 4px;
+}
+@media print {
+  .recipe-video span { display: none; }
+}
 .hero .food {
   aspect-ratio: 1.22;
 }
