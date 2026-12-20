@@ -3997,5 +3997,130 @@ window.RECIPES = [
         ]
       ]
     ]
+  },
+  {
+    "id": "christmas-sausage-roll",
+    "title": "Christmas Sausage Roll",
+    "description": "Puff pastry wrapped around herby sausage and stuffing, with a layer of cranberry sauce and slices of Brie.",
+    "prep": 30,
+    "cook": 40,
+    "marinate": 60,
+    "difficulty": 4,
+    "serves": 3,
+    "protein": "Pork",
+    "cuisine": "British",
+    "method": "Oven",
+    "seasons": [
+      "Winter",
+      "Fall"
+    ],
+    "tags": [
+      "Appetizers",
+      "Christmas",
+      "Sausage rolls",
+      "Jack Smith",
+      "Brie",
+      "Cranberry"
+    ],
+    "video": "https://youtube.com/shorts/PSnCuuIWbig?is=1VKhIH5JoUnoQeJe",
+    "thumbnail": "https://i.ytimg.com/vi/PSnCuuIWbig/hqdefault.jpg",
+    "image": "images/christmas-sausage-roll.svg",
+    "path": "recipes/christmas-sausage-roll/",
+    "added": "2026-12-20",
+    "shopping": [
+      [
+        "Filling",
+        [
+          [
+            "saus",
+            "Fresh sausages",
+            320,
+            "g"
+          ],
+          [
+            "stuff",
+            "Stuffing (prepared weight)",
+            150,
+            "g"
+          ],
+          [
+            "fennel",
+            "Fennel seeds",
+            1,
+            "tsp"
+          ],
+          [
+            "thyme",
+            "Finely chopped thyme",
+            0.5,
+            "tsp"
+          ],
+          [
+            "rose",
+            "Finely chopped rosemary",
+            0.5,
+            "tsp"
+          ],
+          [
+            "salt",
+            "Salt",
+            0,
+            "taste"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            0,
+            "taste"
+          ]
+        ]
+      ],
+      [
+        "Pastry and layers",
+        [
+          [
+            "pastry",
+            "Puff pastry",
+            320,
+            "g"
+          ],
+          [
+            "cran",
+            "Cranberry sauce",
+            100,
+            "g"
+          ],
+          [
+            "brie",
+            "Brie",
+            75,
+            "g"
+          ]
+        ]
+      ],
+      [
+        "Glaze",
+        [
+          [
+            "egg",
+            "Egg (yolk only)",
+            1,
+            "whole"
+          ],
+          [
+            "cream",
+            "Double cream",
+            20,
+            "mL"
+          ],
+          [
+            "poppy",
+            "Poppy seeds",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ]
   }
 ];
