@@ -3868,5 +3868,134 @@ window.RECIPES = [
         ]
       ]
     ]
+  },
+  {
+    "id": "maple-bacon-beans",
+    "title": "Easy stovetop maple bacon beans",
+    "description": "Canned navy beans simmer with browned bacon ends, red onion and maple syrup in one stainless steel pan",
+    "prep": 5,
+    "cook": 25,
+    "marinate": 0,
+    "difficulty": 2,
+    "serves": 4,
+    "protein": "Pork",
+    "cuisine": "Canadian",
+    "method": "Stovetop",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Breakfast",
+      "Side dish",
+      "One pan",
+      "Baked beans"
+    ],
+    "video": null,
+    "image": "images/maple-bacon-beans.svg",
+    "path": "recipes/maple-bacon-beans/",
+    "added": "2026-12-20",
+    "shopping": [
+      [
+        "Meat",
+        [
+          [
+            "bacon",
+            "Bacon ends",
+            200,
+            "g"
+          ]
+        ]
+      ],
+      [
+        "Produce",
+        [
+          [
+            "onion",
+            "Red onion",
+            0.5,
+            ""
+          ],
+          [
+            "garlic",
+            "Garlic",
+            2,
+            "clove"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "beans",
+            "Navy beans (540 mL cans)",
+            2,
+            "can"
+          ],
+          [
+            "maple",
+            "Maple syrup",
+            0.25,
+            "cup"
+          ],
+          [
+            "ketchup",
+            "Ketchup",
+            3,
+            "tbsp"
+          ],
+          [
+            "mustard",
+            "Dijon or yellow mustard",
+            1,
+            "tbsp"
+          ],
+          [
+            "worc",
+            "Worcestershire sauce",
+            1,
+            "tbsp"
+          ],
+          [
+            "vinegar",
+            "Apple cider vinegar",
+            1,
+            "tbsp"
+          ],
+          [
+            "paprika",
+            "Smoked paprika",
+            0.5,
+            "tsp"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            0,
+            "taste"
+          ],
+          [
+            "molasses",
+            "Molasses (optional)",
+            1,
+            "tbsp"
+          ]
+        ]
+      ],
+      [
+        "From the tap",
+        [
+          [
+            "water",
+            "Water",
+            0.5,
+            "cup"
+          ]
+        ]
+      ]
+    ]
   }
 ];
