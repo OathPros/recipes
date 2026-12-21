@@ -4122,5 +4122,373 @@ window.RECIPES = [
         ]
       ]
     ]
-  }
+  },
+  {
+   "id": "peri-peri-chicken-spicy-rice-macho-peas",
+   "title": "Better than Nando’s Peri Peri Chicken, Spicy Rice and ‘Macho Peas’",
+   "description": "Roasted peppers and bird’s eye chillies go into the marinade. While the chicken roasts, make the tomato rice and finish the peas with mint and lemon.",
+   "prep": 25,
+   "cook": 80,
+   "marinate": 120,
+   "marinateMax": 1440,
+   "difficulty": 5,
+   "serves": 4,
+   "protein": "Chicken",
+   "cuisine": "Portuguese-inspired",
+   "method": "Stovetop + oven",
+   "seasons": [
+     "Spring",
+     "Summer",
+     "Fall",
+     "Winter"
+   ],
+   "tags": [
+     "Nando's",
+     "Piri piri",
+     "Spicy",
+     "Dinner",
+     "Meze Mike"
+   ],
+   "video": "https://www.youtube.com/shorts/vmskrz6QL1U",
+   "thumbnail": "https://i.ytimg.com/vi/vmskrz6QL1U/hqdefault.jpg",
+   "image": "images/peri-peri-chicken-spicy-rice-macho-peas.svg",
+   "path": "recipes/peri-peri-chicken-spicy-rice-macho-peas/",
+   "added": "2026-12-21",
+   "shopping": [
+     [
+       "Peri peri chicken",
+       [
+         [
+           "legs",
+           "Skin-on chicken legs",
+           8,
+           "whole"
+         ],
+         [
+           "bell",
+           "Bell peppers",
+           2,
+           "whole"
+         ],
+         [
+           "gar",
+           "Garlic",
+           6,
+           "clove"
+         ],
+         [
+           "hot",
+           "Bird’s eye chillies",
+           12,
+           "whole"
+         ],
+         [
+           "oil",
+           "Olive oil",
+           2,
+           "tbsp"
+         ],
+         [
+           "lemon",
+           "Lemons",
+           1,
+           "whole"
+         ],
+         [
+           "smoke",
+           "Smoked paprika",
+           1,
+           "tbsp"
+         ],
+         [
+           "oreg",
+           "Dried oregano",
+           1,
+           "tbsp"
+         ],
+         [
+           "salt",
+           "Salt",
+           1,
+           "tsp"
+         ],
+         [
+           "pep",
+           "Black pepper",
+           0.5,
+           "tsp"
+         ]
+       ]
+     ],
+     [
+       "Spicy rice",
+       [
+         [
+           "rice",
+           "Jollof rice or basmati (large cup)",
+           1,
+           "cup"
+         ],
+         [
+           "fat",
+           "Ghee or oil",
+           0,
+           "taste"
+         ],
+         [
+           "yellow",
+           "Yellow onion",
+           1,
+           "whole"
+         ],
+         [
+           "red",
+           "Red onion",
+           1,
+           "whole"
+         ],
+         [
+           "sweet",
+           "Sweet pepper",
+           1,
+           "whole"
+         ],
+         [
+           "rg",
+           "Garlic",
+           4,
+           "clove"
+         ],
+         [
+           "rh",
+           "Bird’s eye chillies",
+           4,
+           "whole"
+         ],
+         [
+           "pap",
+           "Paprika",
+           1.5,
+           "tbsp"
+         ],
+         [
+           "ro",
+           "Dried oregano",
+           1,
+           "tbsp"
+         ],
+         [
+           "tur",
+           "Turmeric",
+           1,
+           "tsp"
+         ],
+         [
+           "rs",
+           "Salt",
+           1,
+           "tsp"
+         ],
+         [
+           "rp",
+           "Black pepper",
+           0.5,
+           "tsp"
+         ],
+         [
+           "paste",
+           "Tomato paste",
+           2,
+           "tbsp"
+         ],
+         [
+           "stock",
+           "Chicken stock (same large cup)",
+           1.5,
+           "cup"
+         ],
+         [
+           "pars",
+           "Fresh parsley",
+           1,
+           "handful"
+         ]
+       ]
+     ],
+     [
+       "Macho peas",
+       [
+         [
+           "peas",
+           "Frozen peas",
+           300,
+           "g"
+         ],
+         [
+           "pg",
+           "Garlic",
+           3,
+           "clove"
+         ],
+         [
+           "ph",
+           "Bird’s eye chillies",
+           1,
+           "whole"
+         ],
+         [
+           "ghee",
+           "Ghee",
+           1.5,
+           "tbsp"
+         ],
+         [
+           "pp",
+           "Fresh parsley",
+           1,
+           "handful"
+         ],
+         [
+           "mint",
+           "Fresh mint",
+           1,
+           "handful"
+         ],
+         [
+           "pl",
+           "Lemons",
+           0.5,
+           "whole"
+         ],
+         [
+           "season",
+           "Salt and black pepper",
+           0,
+           "taste"
+         ]
+       ]
+     ]
+   ]
+ },
+  {
+   "id": "chocolate-crunch-cake",
+   "title": "Chocolate Crunch Cake",
+   "description": "Warm ganache seeps into a maple-sweetened chocolate cake. A thick layer of chocolate-coated cornflakes sets into a crisp shell.",
+   "prep": 15,
+   "cook": 215,
+   "marinate": 0,
+   "difficulty": 4,
+   "serves": 12,
+   "protein": "Vegetarian",
+   "cuisine": "American-inspired",
+   "method": "Oven",
+   "seasons": [
+     "Spring",
+     "Summer",
+     "Fall",
+     "Winter"
+   ],
+   "tags": [
+     "Dessert",
+     "Chocolate",
+     "Cake",
+     "Make ahead",
+     "Sivan’s Kitchen"
+   ],
+   "video": "https://www.youtube.com/shorts/JHGbxYzUyWs",
+   "thumbnail": "https://i.ytimg.com/vi/JHGbxYzUyWs/hqdefault.jpg",
+   "image": "images/chocolate-crunch-cake.svg",
+   "path": "recipes/chocolate-crunch-cake/",
+   "added": "2026-12-21",
+   "shopping": [
+     [
+       "Chocolate cake",
+       [
+         [
+           "egg",
+           "Large eggs, room temperature",
+           3,
+           "whole"
+         ],
+         [
+           "syrup",
+           "Maple syrup",
+           0.75,
+           "cup"
+         ],
+         [
+           "oil",
+           "Neutral oil",
+           0.5,
+           "cup"
+         ],
+         [
+           "coffee",
+           "Brewed coffee, coconut milk or milk",
+           0.5,
+           "cup"
+         ],
+         [
+           "cocoa",
+           "Unsweetened cocoa powder",
+           30,
+           "g"
+         ],
+         [
+           "flour",
+           "Self-rising flour",
+           1.5,
+           "cup"
+         ],
+         [
+           "salt",
+           "Salt (optional)",
+           1,
+           "pinch"
+         ]
+       ]
+     ],
+     [
+       "Ganache",
+       [
+         [
+           "cream",
+           "Heavy whipping cream",
+           355,
+           "mL"
+         ],
+         [
+           "ganache",
+           "Semisweet chocolate",
+           198,
+           "g"
+         ]
+       ]
+     ],
+     [
+       "Chocolate crunch",
+       [
+         [
+           "flakes",
+           "Plain cornflakes",
+           5,
+           "cup"
+         ],
+         [
+           "choc",
+           "Semisweet chocolate",
+           198,
+           "g"
+         ],
+         [
+           "coconut",
+           "Coconut oil",
+           1,
+           "tsp"
+         ]
+       ]
+     ]
+   ],
+   "chill": 180
+ }
 ];
