@@ -4490,5 +4490,167 @@ window.RECIPES = [
      ]
    ],
    "chill": 180
- }
+ },
+  {
+    "id": "creamy-tomato-beef-orzo",
+    "title": "Creamy Tomato Beef Orzo",
+    "description": "Orzo simmers in tomato sauce and beef broth. Blended cottage cheese and Parmesan make it creamy, and a handful of spinach wilts into the pot.",
+    "prep": 5,
+    "cook": 35,
+    "marinate": 0,
+    "difficulty": 3,
+    "serves": 4,
+    "protein": "Beef",
+    "cuisine": "Italian-inspired",
+    "method": "Stovetop",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring",
+      "Summer"
+    ],
+    "tags": [
+      "One pot",
+      "Pasta",
+      "High protein",
+      "Weeknight",
+      "cookingwithcar"
+    ],
+    "video": "https://www.youtube.com/shorts/7MpEeun5Q14",
+    "thumbnail": "https://i.ytimg.com/vi/7MpEeun5Q14/hqdefault.jpg",
+    "image": "images/creamy-tomato-beef-orzo.svg",
+    "path": "recipes/creamy-tomato-beef-orzo/",
+    "added": "2026-12-22",
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "onion",
+            "Small onion, diced",
+            1,
+            "whole"
+          ],
+          [
+            "garlic",
+            "Garlic, minced",
+            4,
+            "clove"
+          ],
+          [
+            "spinach",
+            "Spinach, chopped",
+            1,
+            "large handful"
+          ]
+        ]
+      ],
+      [
+        "Meat and dairy",
+        [
+          [
+            "beef",
+            "Ground beef",
+            1,
+            "lb"
+          ],
+          [
+            "cheese",
+            "Cottage cheese",
+            0.5,
+            "cup"
+          ],
+          [
+            "parm",
+            "Freshly grated Parmesan",
+            0.5,
+            "cup"
+          ],
+          [
+            "extra",
+            "Extra Parmesan for serving",
+            0,
+            "taste"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "oil",
+            "Olive oil",
+            1,
+            "tbsp"
+          ],
+          [
+            "paste",
+            "Tomato paste",
+            2,
+            "tbsp"
+          ],
+          [
+            "sauce",
+            "Tomato sauce (15 oz per can)",
+            1,
+            "can"
+          ],
+          [
+            "orzo",
+            "Dry orzo",
+            1,
+            "cup"
+          ],
+          [
+            "broth",
+            "Beef broth",
+            2,
+            "cup"
+          ],
+          [
+            "splash",
+            "Extra beef broth for blending",
+            0,
+            "taste"
+          ],
+          [
+            "season0",
+            "Salt",
+            0,
+            "taste"
+          ],
+          [
+            "season1",
+            "Black pepper",
+            0,
+            "taste"
+          ],
+          [
+            "season2",
+            "Garlic powder",
+            0,
+            "taste"
+          ],
+          [
+            "season3",
+            "Onion powder",
+            0,
+            "taste"
+          ],
+          [
+            "season4",
+            "Italian seasoning",
+            0,
+            "taste"
+          ],
+          [
+            "season5",
+            "Red chili flakes",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ]
+  }
 ];
