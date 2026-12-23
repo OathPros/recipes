@@ -4652,5 +4652,120 @@ window.RECIPES = [
         ]
       ]
     ]
+  },
+  {
+    "id": "thai-peanut-noodles",
+    "title": "10 Min Thai Peanut Noodles",
+    "description": "Quick noodles tossed in a creamy coconut and peanut sauce with chili crisp, fresh ginger and green onions.",
+    "prep": 3,
+    "cook": 7,
+    "marinate": 0,
+    "difficulty": 2,
+    "serves": 2,
+    "protein": "Vegetarian",
+    "cuisine": "Thai-inspired",
+    "method": "Stovetop",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring",
+      "Summer"
+    ],
+    "tags": [
+      "Noodles",
+      "Quick dinner",
+      "Peanut butter",
+      "Chili crisp",
+      "Zach’s Foods"
+    ],
+    "video": "https://www.youtube.com/shorts/oGDQ5hs7bHg",
+    "thumbnail": "https://i.ytimg.com/vi/oGDQ5hs7bHg/hqdefault.jpg",
+    "image": "images/thai-peanut-noodles.svg",
+    "path": "recipes/thai-peanut-noodles/",
+    "added": "2026-12-23",
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "onions",
+            "Green onions",
+            2,
+            "whole"
+          ],
+          [
+            "garlic",
+            "Garlic, minced",
+            1,
+            "clove"
+          ],
+          [
+            "ginger",
+            "Fresh ginger, grated",
+            1,
+            "tsp"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "noodles",
+            "Quick-cooking dried noodles",
+            180,
+            "g"
+          ],
+          [
+            "pb",
+            "Smooth peanut butter",
+            3,
+            "tbsp"
+          ],
+          [
+            "milk",
+            "Coconut milk",
+            0.5,
+            "cup"
+          ],
+          [
+            "soy",
+            "Soy sauce",
+            1.5,
+            "tbsp"
+          ],
+          [
+            "vinegar",
+            "Rice vinegar",
+            1,
+            "tbsp"
+          ],
+          [
+            "honey",
+            "Honey",
+            2,
+            "tsp"
+          ],
+          [
+            "oil",
+            "Toasted sesame oil",
+            1,
+            "tsp"
+          ],
+          [
+            "chili",
+            "Chili crisp",
+            1,
+            "tbsp"
+          ],
+          [
+            "seeds",
+            "Sesame seeds",
+            2,
+            "tsp"
+          ]
+        ]
+      ]
+    ]
   }
 ];
