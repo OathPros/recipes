@@ -4767,5 +4767,153 @@ window.RECIPES = [
         ]
       ]
     ]
+  },
+  {
+    "id": "italian-penicillin-soup",
+    "title": "Italian Penicillin Soup",
+    "description": "Buttery Parmesan pastina in a golden broth of blended carrots, celery, garlic and ginger, finished with fresh lemon.",
+    "prep": 10,
+    "cook": 40,
+    "marinate": 0,
+    "difficulty": 3,
+    "serves": 4,
+    "protein": "Chicken",
+    "cuisine": "Italian-American",
+    "method": "Stovetop",
+    "seasons": [
+      "Fall",
+      "Winter",
+      "Spring"
+    ],
+    "tags": [
+      "Soup",
+      "Pastina",
+      "Comfort food",
+      "Chef Aimee"
+    ],
+    "video": "https://www.youtube.com/shorts/70jZ4jbqpkM",
+    "thumbnail": "https://i.ytimg.com/vi/70jZ4jbqpkM/hqdefault.jpg",
+    "image": "images/italian-penicillin-soup.svg",
+    "path": "recipes/italian-penicillin-soup/",
+    "added": "2026-12-25",
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "carrots",
+            "Carrots",
+            4,
+            "whole"
+          ],
+          [
+            "celery",
+            "Celery",
+            4,
+            "stalk"
+          ],
+          [
+            "onion",
+            "Medium yellow onion",
+            1,
+            "whole"
+          ],
+          [
+            "garlic",
+            "Garlic",
+            4,
+            "clove"
+          ],
+          [
+            "thyme",
+            "Fresh thyme",
+            4,
+            "sprig"
+          ],
+          [
+            "rosemary",
+            "Fresh rosemary",
+            2,
+            "sprig"
+          ],
+          [
+            "lemon",
+            "Lemon",
+            0.5,
+            "whole"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "stock",
+            "Chicken stock",
+            8,
+            "cup"
+          ],
+          [
+            "ginger",
+            "Ginger paste",
+            1,
+            "tsp"
+          ],
+          [
+            "turmeric",
+            "Ground turmeric",
+            0.25,
+            "tsp"
+          ],
+          [
+            "pasta",
+            "Pastina",
+            340,
+            "g"
+          ],
+          [
+            "salt",
+            "Salt",
+            0,
+            "taste"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            0,
+            "taste"
+          ]
+        ]
+      ],
+      [
+        "Dairy & eggs",
+        [
+          [
+            "rind",
+            "Parmesan rind (optional)",
+            1,
+            "whole"
+          ],
+          [
+            "butter",
+            "Butter",
+            4,
+            "tbsp"
+          ],
+          [
+            "cheese",
+            "Freshly grated Parmesan, plus extra to serve",
+            0.5,
+            "cup"
+          ],
+          [
+            "eggs",
+            "Pasteurized eggs (yolks only)",
+            2,
+            "whole"
+          ]
+        ]
+      ]
+    ]
   }
 ];
