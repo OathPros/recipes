@@ -4915,5 +4915,87 @@ window.RECIPES = [
         ]
       ]
     ]
+  },
+  {
+    "id": "squash-cottage-cheese-pasta",
+    "title": "Creamy Squash Pasta with Cottage Cheese & Crispy Sage",
+    "description": "Golden squash and whipped cottage cheese coat each curl of pasta. Finish with a swirl of cheese and sage leaves fried in olive oil.",
+    "prep": 10,
+    "cook": 20,
+    "marinate": 0,
+    "difficulty": 3,
+    "serves": 1,
+    "protein": "Vegetarian",
+    "cuisine": "Italian-inspired",
+    "method": "Stovetop",
+    "seasons": [
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Pasta",
+      "Butternut squash",
+      "Pumpkin",
+      "Cottage cheese",
+      "Jack Smith"
+    ],
+    "video": "https://www.youtube.com/shorts/_H9ReXWhlt4",
+    "thumbnail": "https://i.ytimg.com/vi/_H9ReXWhlt4/hqdefault.jpg",
+    "image": "images/squash-cottage-cheese-pasta.svg",
+    "path": "recipes/squash-cottage-cheese-pasta/",
+    "added": "2026-12-29",
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "squash",
+            "Butternut squash or pumpkin, peeled and seeded",
+            400,
+            "g"
+          ],
+          [
+            "sage",
+            "Fresh sage",
+            4,
+            "sprig"
+          ]
+        ]
+      ],
+      [
+        "Dairy",
+        [
+          [
+            "cheese",
+            "2% cottage cheese",
+            100,
+            "g"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "pasta",
+            "Dry pasta, such as fusilli",
+            100,
+            "g"
+          ],
+          [
+            "oil",
+            "Olive oil",
+            2,
+            "tsp"
+          ],
+          [
+            "salt",
+            "Salt",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ]
   }
 ];
