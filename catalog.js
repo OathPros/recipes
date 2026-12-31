@@ -5107,5 +5107,168 @@ window.RECIPES = [
         ]
       ]
     ]
+  },
+  {
+    "id": "homemade-mountain-dew",
+    "title": "Homemade Mountain Dew",
+    "description": "Rub citrus zest into sugar, then mix in fresh honeydew juice. Pour over ice and top with sparkling water.",
+    "prep": 15,
+    "cook": 0,
+    "marinate": 60,
+    "difficulty": 3,
+    "serves": 3,
+    "protein": "None",
+    "cuisine": "American",
+    "method": "Blender",
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "tags": [
+      "Drinks",
+      "Soda",
+      "Caffeine-free",
+      "Non-alcoholic",
+      "Melon",
+      "ChefsDoor1"
+    ],
+    "shopping": [
+      [
+        "Produce",
+        [
+          [
+            "lemon",
+            "Fresh lemon juice (reserve zest)",
+            150,
+            "ml"
+          ],
+          [
+            "lime",
+            "Fresh lime juice (reserve zest)",
+            50,
+            "ml"
+          ],
+          [
+            "orange",
+            "Fresh orange juice (reserve zest)",
+            60,
+            "ml"
+          ],
+          [
+            "melon",
+            "Strained honeydew juice",
+            500,
+            "ml"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "sugar",
+            "Sugar",
+            100,
+            "g"
+          ],
+          [
+            "acid",
+            "Food-grade citric acid",
+            0,
+            "taste"
+          ],
+          [
+            "salt",
+            "Fine salt",
+            1,
+            "pinch"
+          ]
+        ]
+      ],
+      [
+        "Drinks",
+        [
+          [
+            "water",
+            "Warm water",
+            50,
+            "ml"
+          ],
+          [
+            "sparkling",
+            "Sparkling water",
+            0,
+            "taste"
+          ],
+          [
+            "ice",
+            "Ice",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ],
+    "video": "https://www.youtube.com/shorts/vnjZLCNwEh8",
+    "thumbnail": "https://i.ytimg.com/vi/vnjZLCNwEh8/hqdefault.jpg",
+    "image": "images/homemade-mountain-dew.svg",
+    "path": "recipes/homemade-mountain-dew/",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "easy-poached-egg",
+    "title": "Easy Poached Egg",
+    "description": "A small mesh strainer holds the egg together in gently simmering water. No swirling required.",
+    "prep": 5,
+    "cook": 3,
+    "marinate": 0,
+    "difficulty": 2,
+    "serves": 1,
+    "protein": "Eggs",
+    "cuisine": "International",
+    "method": "Stovetop",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Breakfast",
+      "Brunch",
+      "Eggs",
+      "Poached",
+      "Mesh strainer",
+      "dobrovolskyichef"
+    ],
+    "shopping": [
+      [
+        "Dairy & eggs",
+        [
+          [
+            "eggs",
+            "Eggs",
+            1,
+            "whole"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "water",
+            "Water for poaching",
+            0,
+            "taste"
+          ]
+        ]
+      ]
+    ],
+    "video": "https://www.youtube.com/shorts/qef4K1E7lLo",
+    "thumbnail": "https://i.ytimg.com/vi/qef4K1E7lLo/hqdefault.jpg",
+    "image": "images/easy-poached-egg.svg",
+    "path": "recipes/easy-poached-egg/",
+    "added": "2026-12-31"
   }
 ];
