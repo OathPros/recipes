@@ -4997,5 +4997,115 @@ window.RECIPES = [
         ]
       ]
     ]
+  },
+  {
+    "id": "baked-feta-eggs",
+    "title": "Baked Feta Eggs in Pita",
+    "description": "Bake the eggs around a block of feta, then mash them together with a fork for a creamy breakfast filling. Add fresh basil and mint just before serving.",
+    "prep": 5,
+    "cook": 20,
+    "marinate": 0,
+    "difficulty": 2,
+    "serves": 4,
+    "protein": "Vegetarian",
+    "cuisine": "Mediterranean-inspired",
+    "method": "Oven",
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "tags": [
+      "Breakfast",
+      "Meal prep",
+      "Eggs",
+      "Feta",
+      "High protein",
+      "Wraps",
+      "Pitta",
+      "Feel Good Foodie"
+    ],
+    "video": "https://www.youtube.com/shorts/c0YUC88Cka0",
+    "thumbnail": "https://i.ytimg.com/vi/c0YUC88Cka0/hqdefault.jpg",
+    "image": "images/baked-feta-eggs.svg",
+    "path": "recipes/baked-feta-eggs/",
+    "added": "2026-12-31",
+    "shopping": [
+      [
+        "Dairy & eggs",
+        [
+          [
+            "eggs",
+            "Eggs",
+            12,
+            "whole"
+          ],
+          [
+            "feta",
+            "Block feta",
+            225,
+            "g"
+          ]
+        ]
+      ],
+      [
+        "Pantry",
+        [
+          [
+            "spray",
+            "Cooking oil spray",
+            0,
+            "taste"
+          ],
+          [
+            "oil",
+            "Extra virgin olive oil",
+            30,
+            "ml"
+          ],
+          [
+            "salt",
+            "Salt",
+            0.25,
+            "tsp"
+          ],
+          [
+            "pepper",
+            "Black pepper",
+            0.25,
+            "tsp"
+          ]
+        ]
+      ],
+      [
+        "Produce",
+        [
+          [
+            "basil",
+            "Fresh basil",
+            10,
+            "g"
+          ],
+          [
+            "mint",
+            "Fresh mint leaves",
+            0,
+            "taste"
+          ]
+        ]
+      ],
+      [
+        "Bakery",
+        [
+          [
+            "pita",
+            "Pita breads",
+            4,
+            "whole"
+          ]
+        ]
+      ]
+    ]
   }
 ];
